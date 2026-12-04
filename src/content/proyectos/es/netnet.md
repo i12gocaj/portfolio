@@ -40,4 +40,4 @@ Pero me llevo mucho. Un laboratorio divertidísimo de construir. Entender de ver
 
 La herramienta está publicada en mi repositorio, por si queréis probarla. Eso sí, en vuestra propia red o en entornos controlados donde tengáis permiso. Fueron justo pruebas de concepto como esta las que, en su día, me hicieron apasionarme por la ciberseguridad como lo estoy ahora.
 
-Y no sabéis lo que se siente al tener los conocimientos para saber qué herramienta necesitas en cada situación.
+Porque tener los conocimientos para saber qué herramienta necesitas en cada situación es lo más parecido a un superpoder que conozco.

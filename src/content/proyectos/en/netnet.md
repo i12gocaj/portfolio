@@ -40,4 +40,4 @@ But I got a lot out of it. A really fun lab to build. Truly understanding how wi
 
 The tool is published in my repository if you want to try it. Just do it on your own network or in controlled environments where you have permission. It was proofs of concept like this one that, back in the day, made me as passionate about cybersecurity as I am now.
 
-And you have no idea what it feels like to have the knowledge to know which tool you need in each situation.
+Because having the knowledge to know which tool you need in each situation is the closest thing to a superpower I know.
