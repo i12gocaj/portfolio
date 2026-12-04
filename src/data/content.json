@@ -316,6 +316,52 @@
       }
     },
     {
+      "id": "P-22",
+      "group": "featured",
+      "title": {
+        "en": "Netnet",
+        "es": "Netnet"
+      },
+      "kind": {
+        "en": "Network auditing",
+        "es": "Auditoría de red"
+      },
+      "body": [
+        {
+          "es": "Un panel para macOS que descubre los dispositivos de tu red local y te deja controlarlos: cortarles el acceso, limitar su velocidad, medir su consumo y ver con qué dominios hablan.",
+          "en": "A macOS dashboard that discovers the devices on your local network and lets you control them: cut their access, cap their speed, measure their usage and see which domains they talk to."
+        }
+      ],
+      "details": [
+        {
+          "es": "Descubrimiento por ARP, Bonjour y UPnP; control del tráfico IPv4 mediante ARP spoofing con PF y dummynet; historial de dominios a partir de DNS, SNI y cabeceras HTTP; escaneo de puertos y recogida de banners; laboratorio que simula cortes, latencia y pérdida de paquetes. Pensado para la red propia y equipos autorizados.",
+          "en": "Discovery through ARP, Bonjour and UPnP; IPv4 traffic control through ARP spoofing with PF and dummynet; domain history from DNS, SNI and HTTP headers; port checks and banner grabbing; a lab that simulates outages, latency and packet loss. Built for your own network and authorised devices."
+        }
+      ],
+      "tags": [
+        "Python",
+        "Networking",
+        "ARP",
+        "macOS"
+      ],
+      "links": [
+        {
+          "href": "https://github.com/i12gocaj/netnet",
+          "label": {
+            "en": "View code",
+            "es": "Ver código"
+          }
+        }
+      ],
+      "tone": "#86a3a8",
+      "cover": "netnet",
+      "slug": "netnet",
+      "tagline": {
+        "es": "Mi wifi tiene un botón que devuelve a cualquiera a 1998.",
+        "en": "My wifi has a button that sends anyone back to 1998."
+      }
+    },
+    {
       "id": "P-08",
       "group": "featured",
       "title": {
