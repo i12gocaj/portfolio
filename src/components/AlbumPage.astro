@@ -4,6 +4,8 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import SectionTabs from "@/components/SectionTabs.astro";
 import { type Lang, useTranslations } from "@/i18n/ui";
 import { accounts, photos, videos } from "@/data/album";
+import ReflectionRow from "@/components/ReflectionRow.astro";
+import { reflectionListing } from "@/lib/content";
 
 interface Props {
   lang: Lang;
@@ -13,6 +15,8 @@ const t = useTranslations(lang);
 // Cada copia va un poco torcida, como pegada a mano. El giro es fijo por posición.
 const tilts = [-1.6, 1.1, -0.6, 1.8, -1.2, 0.7, 1.4, -1.9, 0.5, -0.9];
 const first = videos[0];
+// Los poemas de Cosecha propia viven ahora en el álbum.
+const poems = (await reflectionListing(lang)).filter((r) => r.data.kind === "poema");
 ---
 
 <BaseLayout lang={lang} route="album" title={t("album.title")} description={t("album.lead")}>
@@ -28,11 +32,13 @@ const first = videos[0];
       tabs={[
         { id: "fotos", label: t("album.photos") },
         { id: "videos", label: t("album.videos") },
+        { id: "cosecha-propia", label: t("reflections.poem") },
       ]}
     />
 
     <!-- Fotos -->
-    <section data-panel="fotos" aria-label={t("album.photos")} class="pt-12">
+    <section data-panel="fotos" aria-label={t("album.photos")} class="pt-10">
+      <p class="mb-8 text-[0.9375rem] text-slate">{t("album.photosLead")}</p>
       <ul class="prints">
         {
           photos.map((p, i) => (
@@ -95,6 +101,12 @@ const first = videos[0];
           ))
         }
       </div>
+    </section>
+
+    <!-- Cosecha propia -->
+    <section data-panel="cosecha-propia" aria-label={t("reflections.poem")} class="max-w-3xl pt-10">
+      <p class="mb-5 text-[0.9375rem] text-slate">{t("reflections.poemsLead")}</p>
+      {poems.map((r) => <ReflectionRow reflection={r} lang={lang} inSection />)}
     </section>
 
     <p class="mt-20 border-t border-line pt-6 font-mono text-sm text-slate">

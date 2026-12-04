@@ -1,6 +1,5 @@
 ---
 import { type Lang, type RouteKey, route as routeFor, useTranslations } from "@/i18n/ui";
-import { reflectionListing } from "@/lib/content";
 
 interface Props {
   lang: Lang;
@@ -10,13 +9,10 @@ interface Props {
 const { lang, route, paths } = Astro.props;
 const t = useTranslations(lang);
 const home = routeFor(lang, "home");
-// Reflexiones solo aparece en el menú cuando hay algo publicado.
-const hasReflections = (await reflectionListing(lang)).length > 0;
 const nav: { key: RouteKey; label: string }[] = [
   { key: "projects", label: t("nav.projects") },
   { key: "background", label: t("nav.background") },
   { key: "about", label: t("nav.about") },
-  ...(hasReflections ? [{ key: "reflections" as const, label: t("nav.reflections") }] : []),
   { key: "album", label: t("nav.album") },
 ];
 ---

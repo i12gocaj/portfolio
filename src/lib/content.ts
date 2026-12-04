@@ -14,7 +14,7 @@ const visible = ({ data }: { data: { draft: boolean } }) => (import.meta.env.PRO
 
 const byDate = (a: Reflection, b: Reflection) => b.data.date.valueOf() - a.data.date.valueOf();
 
-export const reflectionUrl = (r: Reflection): string => `${route(langOf(r), "reflections")}${slugOf(r)}/`;
+export const reflectionUrl = (r: Reflection): string => `${route(langOf(r), "album")}${slugOf(r)}/`;
 
 /** Reflexiones en un idioma concreto. */
 export async function reflectionsIn(lang: Lang): Promise<Reflection[]> {

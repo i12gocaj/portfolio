@@ -28,7 +28,7 @@ const other: Lang = lang === "es" ? "en" : "es";
 // Sin traducción, el cambio de idioma lleva al listado del otro idioma.
 const alternates = {
   [lang]: reflectionUrl(r),
-  [other]: translation ? reflectionUrl(translation) : route(other, "reflections"),
+  [other]: translation ? reflectionUrl(translation) : route(other, "album"),
 } as Record<Lang, string>;
 // Una portada apaisada necesita más ancho para verse entera a buen tamaño.
 const coverWidth = data.cover && data.cover.width > data.cover.height ? 230 : 140;
@@ -36,7 +36,7 @@ const coverWidth = data.cover && data.cover.width > data.cover.height ? 230 : 14
 
 <BaseLayout
   lang={lang}
-  route="reflections"
+  route="album"
   alternates={alternates}
   title={data.title}
   description={data.description}
@@ -44,7 +44,7 @@ const coverWidth = data.cover && data.cover.width > data.cover.height ? 230 : 14
   article
 >
   <article class="mx-auto max-w-3xl px-5 pb-24 md:px-8">
-    <a href={route(lang, "reflections")} class="meta mt-12 inline-block transition-colors duration-150 hover:text-accent md:mt-16">
+    <a href={`${route(lang, "album")}#cosecha-propia`} class="meta mt-12 inline-block transition-colors duration-150 hover:text-accent md:mt-16">
       <span aria-hidden="true">←</span>{" "}{t("reflections.back")}
     </a>
     <header class="mt-8 grid items-center gap-7 sm:gap-9" style={`--cover: ${coverWidth}px`}>

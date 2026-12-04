@@ -1,0 +1,4 @@
+/reflexiones/ /album/#cosecha-propia 301
+/reflexiones/* /album/:splat 301
+/en/reflections/ /en/album/#cosecha-propia 301
+/en/reflections/* /en/album/:splat 301
