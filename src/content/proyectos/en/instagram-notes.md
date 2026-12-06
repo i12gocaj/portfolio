@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-21
+updated: 2026-12-06
 ---
 
 It all started out of boredom. So much for people saying it's bad to get bored now and then.
@@ -13,6 +13,13 @@ That part really was new. And the first version of a feature tucked inside anoth
 I could. All it took was inspecting the page, copying the video's address and opening it in another tab. I downloaded it and thought that was the end of it.
 
 The video had a song in the background that its author had added from Instagram. But when I played it on my computer, the song wasn't what I heard. I heard the real audio of the recording. You could hear people talking in the background.
+
+<figure class="proof-video">
+<video controls playsinline preload="metadata" poster="/video/instagram-notes.jpg" width="1600" height="1040">
+<source src="/video/instagram-notes.mp4" type="video/mp4">
+</video>
+<figcaption>The proof I sent Meta: in Notes the video has no sound, but opening its direct link plays the original audio. Turn the volume up.</figcaption>
+</figure>
 
 And an alarm went off in my head.
 
@@ -34,4 +41,4 @@ I gave them the hint: maybe it was a matter of geography. I assume they tried fr
 
 If I learned anything, it's that "we can't reproduce it" doesn't always mean the problem isn't there. Sometimes it just means they're looking from somewhere else.
 
-The report and the proof video are in my repository, in case you want to take a look. And no, I still don't understand Instagram Notes.
+The full report is in my repository, in case you want to take a look. And no, I still don't understand Instagram Notes.

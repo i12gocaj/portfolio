@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-21
+updated: 2026-12-06
 ---
 
 Esta historia empieza en un hospital de Rumanía.
@@ -16,6 +16,13 @@ Instagram aceptó el cambio sin ningún problema.
 
 Lo comprobé. Cerré sesión, probé con la contraseña nueva y entré. Hice mil pruebas y todas llegaban al mismo sitio: Instagram no estaba comprobando la contraseña actual. El fallo era tan grande que podías escribir una simple "a", cuando es imposible que una contraseña mida un solo carácter.
 
+<figure class="proof-video is-portrait">
+<video controls playsinline preload="metadata" poster="/video/instagram-password-bypass.jpg" width="590" height="1280">
+<source src="/video/instagram-password-bypass.mp4" type="video/mp4">
+</video>
+<figcaption>La prueba que envié a Meta: como contraseña actual, una sola «a». Instagram acepta el cambio igualmente.</figcaption>
+</figure>
+
 Un fallo tontísimo, de los que no piden herramientas ni conocimientos, solo equivocarse. Y justo por eso era grave: cualquiera con tu sesión abierta un minuto podía quedarse con tu cuenta.
 
 ---
@@ -26,6 +33,6 @@ Semanas después, el truco dejó de funcionar. Lo habían corregido sin decir un
 
 Supongo que les salía más caro darme la razón que arreglarlo en silencio. O que daba cierta vergüenza reconocer que se les había colado algo así. No lo sé, porque nunca me lo dijeron.
 
-Está todo documentado en mi repositorio, con el informe, sus respuestas y el vídeo de la prueba, para que podáis ver que esto pasó de verdad aunque cueste creerlo. A mí también me costó, y eso que lo tenía delante.
+El vídeo de arriba es la prueba que les mandé, y el informe con sus respuestas está en mi repositorio. Lo dejo todo a la vista para que podáis ver que esto pasó de verdad aunque cueste creerlo. A mí también me costó, y eso que lo tenía delante.
 
 Un mes más tarde, otra tarde de aburrimiento me llevó a las [Notas de Instagram](/proyectos/instagram-notes/). Pero esa es otra historia.

@@ -189,6 +189,24 @@
   .prose img {
     border-radius: 2px;
   }
+  .prose video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    background: var(--line);
+  }
+  /* Grabaciones de móvil: que no ocupen más que la pantalla. */
+  .prose .is-portrait video {
+    width: auto;
+    max-width: 100%;
+    max-height: min(80vh, 40rem);
+    margin-inline: auto;
+  }
+  .prose .is-portrait figcaption {
+    text-align: center;
+  }
   .prose figcaption {
     margin-top: 0.6em;
     font-family: var(--font-mono);

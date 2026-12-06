@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-21
+updated: 2026-12-06
 ---
 
 Todo empezó por aburrimiento. Para que luego digan que no es bueno aburrirse de vez en cuando.
@@ -13,6 +13,13 @@ Eso sí que era reciente. Y la primera versión de una función metida dentro de
 Se podía. Bastaba con inspeccionar la página, copiar la dirección del vídeo y abrirla en otra pestaña. Lo descargué y pensé que ahí se acababa todo.
 
 El vídeo llevaba de fondo una canción que su autor le había puesto desde Instagram. Pero cuando lo reproduje en mi ordenador no sonaba la canción. Sonaba el audio real de la grabación. Se oía a gente hablando al fondo.
+
+<figure class="proof-video">
+<video controls playsinline preload="metadata" poster="/video/instagram-notes.jpg" width="1600" height="1040">
+<source src="/video/instagram-notes.mp4" type="video/mp4">
+</video>
+<figcaption>La prueba que envié a Meta: en Notes el vídeo no tiene sonido, pero al abrir su enlace directo se oye el audio original. Sube el volumen.</figcaption>
+</figure>
 
 Y saltó la alarma dentro de mi cabeza.
 
@@ -34,4 +41,4 @@ Les di la pista: quizá era una cuestión geográfica. Supongo que lo probaron d
 
 Si algo aprendí es que un "no conseguimos reproducirlo" no siempre significa que el problema no exista. A veces solo significa que lo están mirando desde otro sitio.
 
-El informe y el vídeo de la prueba están en mi repositorio, por si queréis echarle un vistazo. Y no, sigo sin entender Instagram Notes.
+El informe completo está en mi repositorio, por si queréis echarle un vistazo. Y no, sigo sin entender Instagram Notes.

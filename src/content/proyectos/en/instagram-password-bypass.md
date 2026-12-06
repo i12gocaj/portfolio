@@ -1,5 +1,5 @@
 ---
-updated: 2026-11-21
+updated: 2026-12-06
 ---
 
 This story begins in a hospital in Romania.
@@ -16,6 +16,13 @@ Instagram accepted the change without any trouble.
 
 I checked. I logged out, tried the new password and got in. I ran a thousand tests and they all ended in the same place: Instagram wasn't checking the current password. The flaw was so big that you could type a single "a", when no password can possibly be one character long.
 
+<figure class="proof-video is-portrait">
+<video controls playsinline preload="metadata" poster="/video/instagram-password-bypass.jpg" width="590" height="1280">
+<source src="/video/instagram-password-bypass.mp4" type="video/mp4">
+</video>
+<figcaption>The proof I sent Meta: a single "a" as the current password. Instagram accepts the change anyway.</figcaption>
+</figure>
+
 A really silly bug, the kind that needs no tools or knowledge, just a mistake. And that is exactly why it was serious: anyone with your session open for a minute could take over your account.
 
 ---
@@ -26,6 +33,6 @@ Weeks later, the trick stopped working. They had fixed it without a word.
 
 I suppose admitting I was right cost them more than fixing it quietly. Or that it was a little embarrassing to acknowledge something like that had slipped through. I don't know, because they never told me.
 
-It's all documented in my repository, with the report, their replies and the proof video, so you can see this really happened even if it's hard to believe. I found it hard to believe too, and I had it right in front of me.
+The video above is the proof I sent them, and the report with their replies is in my repository. I'm leaving it all out in the open so you can see this really happened even if it's hard to believe. I found it hard to believe too, and I had it right in front of me.
 
 A month later, another bored afternoon led me to [Instagram Notes](/en/projects/instagram-notes/). But that's another story.
