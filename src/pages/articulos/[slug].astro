@@ -1,0 +1,16 @@
+---
+import ArticleDetail from "@/components/ArticleDetail.astro";
+import { articlesIn, slugOf, type Article } from "@/lib/content";
+
+export async function getStaticPaths() {
+  const items = await articlesIn("es");
+  return items.map((article) => ({ params: { slug: slugOf(article) }, props: { article } }));
+}
+
+interface Props {
+  article: Article;
+}
+const { article } = Astro.props;
+---
+
+<ArticleDetail article={article} />

@@ -3,8 +3,9 @@ import { type Lang, route } from "@/i18n/ui";
 
 export type Reflection = CollectionEntry<"reflections">;
 export type ProjectNote = CollectionEntry<"projectNotes">;
+export type Article = CollectionEntry<"articles">;
 
-type Entry = Reflection | ProjectNote;
+type Entry = Reflection | ProjectNote | Article;
 
 export const langOf = (entry: Entry): Lang => (entry.id.startsWith("en/") ? "en" : "es");
 export const slugOf = (entry: Entry): string => entry.id.replace(/^(es|en)\//, "");
@@ -12,7 +13,7 @@ export const slugOf = (entry: Entry): string => entry.id.replace(/^(es|en)\//, "
 /** Los borradores se ven en desarrollo y se excluyen al compilar para producción. */
 const visible = ({ data }: { data: { draft: boolean } }) => (import.meta.env.PROD ? !data.draft : true);
 
-const byDate = (a: Reflection, b: Reflection) => b.data.date.valueOf() - a.data.date.valueOf();
+const byDate = (a: Reflection | Article, b: Reflection | Article) => b.data.date.valueOf() - a.data.date.valueOf();
 
 export const reflectionUrl = (r: Reflection): string => `${route(langOf(r), "album")}${slugOf(r)}/`;
 
@@ -36,6 +37,18 @@ export async function reflectionListing(lang: Lang): Promise<Reflection[]> {
 export async function reflectionTranslation(r: Reflection): Promise<Reflection | undefined> {
   const other: Lang = langOf(r) === "es" ? "en" : "es";
   return (await reflectionsIn(other)).find((x) => slugOf(x) === slugOf(r));
+}
+
+export const articleUrl = (a: Article): string => `${route(langOf(a), "articles")}${slugOf(a)}/`;
+
+/** Artículos en un idioma concreto, del más reciente al más antiguo. */
+export async function articlesIn(lang: Lang): Promise<Article[]> {
+  return (await getCollection("articles", visible)).filter((a) => langOf(a) === lang).sort(byDate);
+}
+
+export async function articleTranslation(a: Article): Promise<Article | undefined> {
+  const other: Lang = langOf(a) === "es" ? "en" : "es";
+  return (await articlesIn(other)).find((x) => slugOf(x) === slugOf(a));
 }
 
 /** Texto largo de un proyecto: en el idioma pedido o, si no existe, en español. */

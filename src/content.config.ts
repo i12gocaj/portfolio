@@ -53,4 +53,23 @@ const projectNotes = defineCollection({
   }),
 });
 
-export const collections = { reflections, projectNotes };
+/** Artículos: investigaciones y estudios contados en primera persona, con portada tipo libro. */
+const articles = defineCollection({
+  loader: glob({ pattern: "{es,en}/*.{md,mdx}", base: "./src/content/articulos" }),
+  schema: ({ image }) =>
+    z.object({
+      title: z.string(),
+      description: z.string(),
+      date: z.coerce.date(),
+      /** Tema en una o dos palabras, encima del título. */
+      kicker: z.string().optional(),
+      tags: z.array(z.string()).default([]),
+      cover: image().optional(),
+      coverAlt: z.string().default(""),
+      /** Color plano de la portada mientras no haya ilustración. */
+      tone: z.string().default("#f8daac"),
+      draft: z.boolean().default(false),
+    }),
+});
+
+export const collections = { reflections, projectNotes, articles };
