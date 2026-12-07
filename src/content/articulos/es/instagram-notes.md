@@ -51,4 +51,4 @@ Les di la pista: quizá era una cuestión geográfica. Supongo que lo probaron d
 
 Si algo aprendí es que un "no conseguimos reproducirlo" no siempre significa que el problema no exista. A veces solo significa que lo están mirando desde otro sitio.
 
-El informe completo está en mi repositorio, por si queréis echarle un vistazo. Y no, sigo sin entender Instagram Notes.
+El informe completo está en [mi repositorio](https://github.com/i12gocaj/Instagram-Notes-Audio-Leakage-via-URL-Extraction-Fixed), por si queréis echarle un vistazo. Y no, sigo sin entender Instagram Notes.

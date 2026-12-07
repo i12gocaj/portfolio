@@ -1,65 +1,6 @@
 {
   "projects": [
     {
-      "group": "featured",
-      "title": {
-        "en": "CCBHash collision study",
-        "es": "Estudio de colisiones de CCBHash"
-      },
-      "kind": {
-        "en": "Malware research",
-        "es": "Investigación de malware"
-      },
-      "body": [
-        {
-          "en": "A reproducible study of when and why CCBHash, a function-level fuzzy hash for malware similarity, gives different functions the same signature. It separates three causes: information discarded before hashing, numeric quantization and 16-bit digest collisions.",
-          "es": "Un estudio reproducible de cuándo y por qué CCBHash, un fuzzy hash a nivel de función para similitud de malware, asigna la misma firma a funciones distintas. Separa tres causas: la información descartada antes del hash, la cuantización numérica y las colisiones del digest de 16 bits."
-        },
-        {
-          "en": "It builds 256 x86-64 functions with an identical signature and provably different return values, and counts every equal-signature pair among 7.2 million functions from a public corpus.",
-          "es": "Construye 256 funciones x86-64 con firma idéntica y valores de retorno demostrablemente distintos, y cuenta todos los pares con la misma firma entre 7,2 millones de funciones de un corpus público."
-        }
-      ],
-      "details": [],
-      "tags": [
-        "Malware Analysis",
-        "Fuzzy Hashing",
-        "Reverse Engineering",
-        "radare2"
-      ],
-      "links": [
-        {
-          "href": "https://github.com/i12gocaj/ccbhash-collision-study",
-          "label": {
-            "en": "View code",
-            "es": "Ver código"
-          }
-        },
-        {
-          "href": "https://github.com/i12gocaj/ccbhash-collision-study/blob/main/output/pdf/ESTUDIO_CCBHASH.pdf",
-          "label": {
-            "en": "Read the paper (PDF, Spanish)",
-            "es": "Leer el manuscrito (PDF)"
-          }
-        },
-        {
-          "href": "https://doi.org/10.5281/zenodo.24406637",
-          "label": {
-            "en": "DOI",
-            "es": "DOI"
-          }
-        }
-      ],
-      "tone": "#d9b48f",
-      "id": "P-01",
-      "slug": "ccbhash",
-      "cover": "ccbhash",
-      "tagline": {
-        "es": "«Quien quiera, que se anime», dijo el profesor. Me animé.",
-        "en": "\"Anyone who wants to can have a go,\" the professor said. I had a go."
-      }
-    },
-    {
       "id": "P-03",
       "group": "featured",
       "title": {
@@ -231,54 +172,6 @@
       "tagline": {
         "es": "Mi wifi tiene un botón que devuelve a cualquiera a 1998.",
         "en": "My wifi has a button that sends anyone back to 1998."
-      }
-    },
-    {
-      "id": "P-08",
-      "group": "featured",
-      "title": {
-        "en": "Financial market prediction: BSc thesis",
-        "es": "Predicción de mercados financieros: TFG"
-      },
-      "kind": {
-        "es": "Trabajo de fin de grado",
-        "en": "BSc thesis"
-      },
-      "body": [
-        {
-          "en": "My Computer Engineering thesis, graded 10/10. I compared statistical, machine learning and deep learning models for predicting price direction in Bitcoin, Tesla and Nvidia. I also tested whether news sentiment from GDELT improved the predictions.",
-          "es": "Mi Trabajo de Fin de Grado en Ingeniería Informática, calificado con un 10/10. Comparé modelos estadísticos, de machine learning y de deep learning para predecir la dirección del precio de Bitcoin, Tesla y Nvidia. También comprobé si el sentimiento de las noticias de GDELT mejoraba las predicciones."
-        }
-      ],
-      "details": [],
-      "tags": [
-        "Python",
-        "Machine Learning",
-        "Deep Learning",
-        "GDELT Sentiment"
-      ],
-      "links": [
-        {
-          "href": "https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros",
-          "label": {
-            "en": "GitHub",
-            "es": "GitHub"
-          }
-        },
-        {
-          "href": "https://github.com/i12gocaj/portfolio/releases/download/tfg-defense-audio/tfg.m4a",
-          "label": {
-            "en": "Thesis presentation audio (12:17)",
-            "es": "Audio de la defensa del TFG (12:17)"
-          }
-        }
-      ],
-      "tone": "#d8c39a",
-      "slug": "tfg-mercados",
-      "cover": "tfg-mercados",
-      "tagline": {
-        "es": "Mis primeros resultados predecían la bolsa. Demasiado bien.",
-        "en": "My first results predicted the stock market. Too well."
       }
     },
     {

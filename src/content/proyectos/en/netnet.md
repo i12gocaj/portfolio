@@ -38,6 +38,6 @@ I think that's precisely why. Knowing I had control over the devices in my home 
 
 But I got a lot out of it. A really fun lab to build. Truly understanding how wifi network hacking works, not just by hearsay. A few laughs, with the permission of whoever was on the other end. And the peace of mind of having a powerful tool at hand in case it's ever needed. You never know what situation it might get you out of.
 
-The tool is published in my repository if you want to try it. Just do it on your own network or in controlled environments where you have permission. It was proofs of concept like this one that, back in the day, made me as passionate about cybersecurity as I am now.
+The tool is published in [my repository](https://github.com/i12gocaj/netnet) if you want to try it. Just do it on your own network or in controlled environments where you have permission. It was proofs of concept like this one that, back in the day, made me as passionate about cybersecurity as I am now.
 
 Because having the knowledge to know which tool you need in each situation is the closest thing to a superpower I know.

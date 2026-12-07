@@ -95,7 +95,7 @@ Everything in that email was filler with a single mission: look normal and never
 
 Mine, apparently, is. So if in a few weeks an email from that domain asks me to log in somewhere, I'll know where it came from.
 
-Every copy was unique, and they were all the same email. The trick fools anyone comparing exact fingerprints. Not anyone measuring resemblance. Not me either.
+Every copy was unique, and they were all the same email. The trick fools anyone comparing exact fingerprints, but not anyone who looks at the resemblance.
 
 ---
 

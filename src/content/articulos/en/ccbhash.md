@@ -1,5 +1,19 @@
 ---
-updated: 2026-11-21
+title: "CCBHash collision study"
+description: "\"Anyone who wants to can have a go,\" the professor said. I had a go."
+cover: ../../../assets/covers/articulos/ccbhash.jpg
+coverAlt: "Two different keys casting the same shadow"
+date: 2026-11-21
+kicker: "Malware research"
+tone: "#d9b48f"
+tags: ["Malware Analysis", "Fuzzy Hashing", "Reverse Engineering", "radare2"]
+links:
+  - href: https://github.com/i12gocaj/ccbhash-collision-study
+    label: "View code"
+  - href: https://github.com/i12gocaj/ccbhash-collision-study/blob/main/output/pdf/ESTUDIO_CCBHASH.pdf
+    label: "Read the paper (PDF, Spanish)"
+  - href: https://doi.org/10.5281/zenodo.24406637
+    label: "DOI"
 ---
 
 This story begins on an ordinary day in a static analysis class with Professor José Antonio Onieva, on the Expert Diploma in Reverse Engineering and Malware Intelligence.
@@ -20,4 +34,4 @@ What came out fits in one sentence: an equal signature does not imply equal beha
 
 I came to class and showed him. First came the surprise that someone had actually taken it on because of a passing remark. Then, after skimming it, that it looked very good.
 
-And that is where I still am today, waiting for the review to finish so it can be published as a contribution to the research. In the meantime, the full study and the way to reproduce it are in the repository.
+And that is where I still am today, waiting for the review to finish so it can be published as a contribution to the research. In the meantime, the full study and the way to reproduce it are in [the repository](https://github.com/i12gocaj/ccbhash-collision-study).

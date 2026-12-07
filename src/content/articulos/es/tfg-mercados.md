@@ -1,5 +1,19 @@
 ---
-updated: 2026-11-21
+title: "Predicción de mercados financieros: TFG"
+description: "Mis primeros resultados predecían la bolsa. Demasiado bien."
+cover: ../../../assets/covers/articulos/tfg-mercados.jpg
+coverAlt: "Una veleta girando con el viento"
+date: 2026-11-21
+kicker: "Trabajo de fin de grado"
+tone: "#d8c39a"
+tags: ["Python", "Machine Learning", "Deep Learning", "GDELT Sentiment"]
+links:
+  - href: https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros
+    label: "GitHub"
+  - href: https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros/blob/main/memoria/__memoria.pdf
+    label: "Leer la memoria (PDF)"
+  - href: https://github.com/i12gocaj/portfolio/releases/download/tfg-defense-audio/tfg.m4a
+    label: "Audio de la defensa del TFG (12:17)"
 ---
 
 El problema de tener tantísimas ideas por segundo es que, cuando te piden que elijas una sobre la que investigar, te quedas en blanco.
@@ -28,4 +42,4 @@ Con eso corregido llegué a la conclusión de verdad. No, no somos mejores que e
 
 Fue un estudio interesantísimo y me motivó muchísimo, porque me ayudó a entender qué ocurre con mi dinero cuando invierto. Y a entender de verdad la teoría del mercado eficiente, que viene a decir que el precio ya incluye la información que tú acabas de leer. Si crees que una empresa va a presentar buenos resultados porque lo has visto en las noticias, el mercado ya está valorando esa probabilidad. No eres un privilegiado por saberlo.
 
-Me pusieron un 10 por lo robusto del estudio. Aunque noté la desilusión del tribunal al ver que no se iban a hacer ricos conmigo.
+Me pusieron un 10 por lo robusto del estudio. La [memoria completa](https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros/blob/main/memoria/__memoria.pdf) está en mi repositorio. Aunque noté la desilusión del tribunal al ver que no se iban a hacer ricos conmigo.

@@ -95,7 +95,7 @@ Todo en ese correo era relleno con una sola misión: parecer normal y no repetir
 
 La mía, por lo visto, lo está. Así que si dentro de unas semanas me llega un correo de ese dominio pidiéndome que inicie sesión en algún sitio, ya sé de dónde viene.
 
-Cada copia era única, y todas eran el mismo correo. El truco engaña a quien compara huellas exactas. A quien mide el parecido, no. A mí tampoco.
+Cada copia era única, y todas eran el mismo correo. El truco engaña a quien compara huellas exactas, pero no a quien se fija en el parecido.
 
 ---
 

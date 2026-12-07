@@ -38,6 +38,6 @@ Creo que fue precisamente eso. Saber que tenía el control sobre los dispositivo
 
 Pero me llevo mucho. Un laboratorio divertidísimo de construir. Entender de verdad cómo funciona el hacking de redes wifi, y no solo de oídas. Unas cuantas risas, con permiso de quien estuviera al otro lado. Y la tranquilidad de tener a mano una herramienta potente por si algún día hace falta. Nunca se sabe de qué situación te va a salvar.
 
-La herramienta está publicada en mi repositorio, por si queréis probarla. Eso sí, en vuestra propia red o en entornos controlados donde tengáis permiso. Fueron justo pruebas de concepto como esta las que, en su día, me hicieron apasionarme por la ciberseguridad como lo estoy ahora.
+La herramienta está publicada en [mi repositorio](https://github.com/i12gocaj/netnet), por si queréis probarla. Eso sí, en vuestra propia red o en entornos controlados donde tengáis permiso. Fueron justo pruebas de concepto como esta las que, en su día, me hicieron apasionarme por la ciberseguridad como lo estoy ahora.
 
 Porque tener los conocimientos para saber qué herramienta necesitas en cada situación es lo más parecido a un superpoder que conozco.
