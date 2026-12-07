@@ -9,7 +9,7 @@ tone: "#a8979c"
 tags: ["Vulnerability Research", "Account Takeover", "Meta Bug Bounty"]
 links:
   - href: https://github.com/i12gocaj/instagram-password-bypass
-    label: "GitHub"
+    label: "View report"
 ---
 
 This story begins in a hospital in Romania.

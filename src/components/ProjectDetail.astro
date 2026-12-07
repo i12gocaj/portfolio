@@ -17,6 +17,8 @@ const note = await projectNote(p.slug!, lang);
 const rendered = note ? await render(note) : undefined;
 const Content = rendered?.Content;
 const cover = coverOf(p);
+// Un recurso que el texto ya enlaza no se repite en la cabecera.
+const links = p.links.filter((l) => !note?.body?.includes(`](${l.href})`));
 const alternates = { es: projectUrl(p, "es")!, en: projectUrl(p, "en")! };
 ---
 
@@ -45,9 +47,9 @@ const alternates = { es: projectUrl(p, "es")!, en: projectUrl(p, "en")! };
         </h1>
         <p class="mt-4 text-xl leading-relaxed text-slate">{(p.tagline ?? p.body[0])?.[lang]}</p>
         {
-          p.links.length > 0 && (
+          links.length > 0 && (
             <ul aria-label={t("projects.links")} class="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
-              {p.links.map((l) => (
+              {links.map((l) => (
                 <li>
                   <a
                     href={l.href}

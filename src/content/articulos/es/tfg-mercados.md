@@ -9,7 +9,7 @@ tone: "#d8c39a"
 tags: ["Python", "Machine Learning", "Deep Learning", "GDELT Sentiment"]
 links:
   - href: https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros
-    label: "GitHub"
+    label: "Ver código"
   - href: https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros/blob/main/memoria/__memoria.pdf
     label: "Leer la memoria (PDF)"
   - href: https://github.com/i12gocaj/portfolio/releases/download/tfg-defense-audio/tfg.m4a

@@ -9,7 +9,7 @@ tone: "#6fa596"
 tags: ["Mobile Security", "Logical Vulnerability", "Responsible Disclosure"]
 links:
   - href: https://github.com/i12gocaj/club-gym-sierra-time-bypass
-    label: "GitHub"
+    label: "View report"
 ---
 
 There is a rule that gets repeated endlessly in cybersecurity: never trust what the user sends you. This story is about that, although I got to it by an unusual route. Through my parents.

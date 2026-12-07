@@ -9,7 +9,7 @@ tone: "#6fa596"
 tags: ["Mobile Security", "Logical Vulnerability", "Responsible Disclosure"]
 links:
   - href: https://github.com/i12gocaj/club-gym-sierra-time-bypass
-    label: "GitHub"
+    label: "Ver informe"
 ---
 
 Hay una regla que en ciberseguridad se repite hasta el aburrimiento: nunca te fíes de lo que te envía el usuario. Esta historia va de eso, aunque llegué a ella por un camino poco habitual. Por mis padres.
