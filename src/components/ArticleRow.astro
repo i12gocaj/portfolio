@@ -6,8 +6,10 @@ import { articleUrl, formatDate, readingMinutes, type Article } from "@/lib/cont
 interface Props {
   article: Article;
   lang: Lang;
+  /** Nivel del título: h2 en el listado, h3 dentro de una sección de la portada. */
+  as?: "h2" | "h3";
 }
-const { article: a, lang } = Astro.props;
+const { article: a, lang, as: Heading = "h2" } = Astro.props;
 const t = useTranslations(lang);
 const { data } = a;
 ---
@@ -25,9 +27,9 @@ const { data } = a;
         <span>{readingMinutes(a)} {t("text.min")}</span>
         {data.draft && <span class="!text-copper">[{t("text.draft")}]</span>}
       </p>
-      <h2 class="mt-2 text-xl font-semibold tracking-tight leading-snug transition-colors duration-150 group-hover:text-accent">
+      <Heading class="mt-2 text-xl font-semibold tracking-tight leading-snug transition-colors duration-150 group-hover:text-accent">
         {data.title}
-      </h2>
+      </Heading>
       <p class="mt-1.5 line-clamp-2 text-[0.9375rem] leading-relaxed text-slate sm:line-clamp-3">{data.description}</p>
       <span class="meta mt-2.5 inline-block !text-accent">{t("articles.read")} <span aria-hidden="true">→</span></span>
     </div>

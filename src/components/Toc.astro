@@ -5,17 +5,23 @@ interface Props {
 }
 const { headings, label } = Astro.props;
 const toc = headings.filter((h) => h.depth === 2);
+const pad = (n: number) => String(n).padStart(2, "0");
 ---
 
 {
   toc.length > 2 && (
-    <nav aria-label={label} class="border-l-2 border-line pl-4">
-      <p class="meta mb-2">{label}</p>
-      <ol class="space-y-1 text-[0.9375rem]">
-        {toc.map((h) => (
+    <nav aria-label={label} class="border-y border-line py-5">
+      <p class="meta mb-3 !text-accent">{label}</p>
+      <ol class="space-y-2">
+        {toc.map((h, i) => (
           <li>
-            <a href={`#${h.slug}`} class="text-slate transition-colors duration-150 hover:text-accent">
-              {h.text}
+            <a href={`#${h.slug}`} class="group flex items-baseline gap-4">
+              <span class="font-mono text-xs tabular-nums text-frame transition-colors duration-150 group-hover:text-accent" aria-hidden="true">
+                {pad(i + 1)}
+              </span>
+              <span class="text-[0.9375rem] text-ink underline decoration-line decoration-1 underline-offset-4 transition-colors duration-150 group-hover:text-accent group-hover:decoration-accent">
+                {h.text}
+              </span>
             </a>
           </li>
         ))}

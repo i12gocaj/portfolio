@@ -2,16 +2,19 @@
 import { Image } from "astro:assets";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ProjectCard from "@/components/ProjectCard.astro";
+import ArticleRow from "@/components/ArticleRow.astro";
 import profile from "@/assets/profile.jpg";
 import { type Lang, route, useTranslations } from "@/i18n/ui";
 import { contact, highlights } from "@/data/home";
 import { featured } from "@/data/content";
+import { articlesIn } from "@/lib/content";
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 const t = useTranslations(lang);
+const articles = (await articlesIn(lang)).slice(0, 3);
 ---
 
 <BaseLayout lang={lang} route="home">
@@ -107,6 +110,24 @@ const t = useTranslations(lang);
       </ul>
     </section>
 
+    <!-- Artículos -->
+    {
+      articles.length > 0 && (
+        <section id="articulos" aria-labelledby="articles-title" class="max-w-3xl scroll-mt-24 pb-20 md:pb-28">
+          <div class="mb-4 flex items-baseline justify-between gap-4">
+            <h2 id="articles-title" class="meta !text-accent !text-xs">{t("articles.latest")}</h2>
+            <a href={route(lang, "articles")} class="meta transition-colors duration-150 hover:text-accent">
+              {t("articles.back")} <span aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="border-b border-line">
+            {articles.map((a) => (
+              <ArticleRow article={a} lang={lang} as="h3" />
+            ))}
+          </div>
+        </section>
+      )
+    }
 
     <!-- Contacto -->
     <section id="contacto" aria-labelledby="contact-title" class="scroll-mt-24 border-t border-line py-16 md:py-20">

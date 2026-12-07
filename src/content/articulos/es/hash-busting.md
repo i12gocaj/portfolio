@@ -1,6 +1,6 @@
 ---
 title: Me usaron para calentar un dominio
-description: Un correo vacío, un truco de hash busting y un phishing que todavía no ha llegado.
+description: Un correo que no pedía nada, un adjunto de 119 bytes y el truco de hash busting que lo hacía único en cada envío.
 cover: ../../../assets/covers/articulos/hash-busting.jpg
 coverAlt: Una columna de sobres idénticos, cada uno con un sello distinto, que proyectan una sola sombra
 date: 2026-12-07
