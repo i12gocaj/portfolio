@@ -1,5 +1,15 @@
 ---
-updated: 2026-12-06
+title: "Fuga de audio en Instagram Notes"
+description: "El vídeo estaba en silencio. El audio, no."
+cover: ../../../assets/covers/articulos/instagram-notes.jpg
+coverAlt: "Un megáfono envuelto en un trapo del que se escapan ondas de cobre"
+date: 2026-12-06
+kicker: "Divulgación de vulnerabilidad"
+tone: "#c98568"
+tags: ["Vulnerability Research", "Web Security", "Meta Bug Bounty", "$1,000"]
+links:
+  - href: https://github.com/i12gocaj/Instagram-Notes-Audio-Leakage-via-URL-Extraction-Fixed
+    label: "Ver informe"
 ---
 
 Todo empezó por aburrimiento. Para que luego digan que no es bueno aburrirse de vez en cuando.

@@ -47,6 +47,16 @@ const articles = (await articlesIn(lang)).slice(0, 3);
           >
             {t("hero.cta")} <span aria-hidden="true">↓</span>
           </a>
+          {
+            articles.length > 0 && (
+              <a
+                href="#articulos"
+                class="inline-flex items-center gap-2 border border-ink px-5 py-3 text-[0.9375rem] font-medium text-ink transition-colors duration-150 hover:border-accent hover:text-accent"
+              >
+                {t("hero.articles")} <span aria-hidden="true">↓</span>
+              </a>
+            )
+          }
           <a
             href={contact.cv}
             class="inline-flex items-center gap-2 font-mono text-sm text-slate transition-colors duration-150 hover:text-accent"

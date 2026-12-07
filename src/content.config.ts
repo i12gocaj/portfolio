@@ -68,6 +68,8 @@ const articles = defineCollection({
       coverAlt: z.string().default(""),
       /** Color plano de la portada mientras no haya ilustración. */
       tone: z.string().default("#f8daac"),
+      /** Enlaces bajo la entradilla: informe, repositorio... */
+      links: z.array(z.object({ href: z.string(), label: z.string() })).default([]),
       draft: z.boolean().default(false),
     }),
 });

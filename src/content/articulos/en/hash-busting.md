@@ -1,6 +1,6 @@
 ---
 title: They used me to warm up a domain
-description: An email that asked for nothing, a 119-byte attachment and the hash busting trick that made every copy unique.
+description: An empty email slipped into my inbox. What it carried inside is called hash busting.
 cover: ../../../assets/covers/articulos/hash-busting.jpg
 coverAlt: A column of identical envelopes, each with a different stamp, casting a single shadow
 date: 2026-12-07

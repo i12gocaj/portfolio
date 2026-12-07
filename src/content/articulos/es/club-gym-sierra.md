@@ -1,5 +1,15 @@
 ---
-updated: 2026-11-21
+title: "Bypass horario en Club Gym Sierra"
+description: "La reserva de clases abría 24 horas antes. Para casi todo el mundo."
+cover: ../../../assets/covers/articulos/club-gym-sierra.jpg
+coverAlt: "Un reloj de bolsillo con las agujas giradas hacia atrás"
+date: 2026-11-21
+kicker: "Seguridad móvil"
+tone: "#6fa596"
+tags: ["Mobile Security", "Logical Vulnerability", "Responsible Disclosure"]
+links:
+  - href: https://github.com/i12gocaj/club-gym-sierra-time-bypass
+    label: "GitHub"
 ---
 
 Hay una regla que en ciberseguridad se repite hasta el aburrimiento: nunca te fíes de lo que te envía el usuario. Esta historia va de eso, aunque llegué a ella por un camino poco habitual. Por mis padres.

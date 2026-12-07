@@ -2,3 +2,15 @@
 /reflexiones/* /album/:splat 301
 /en/reflections/ /en/album/#cosecha-propia 301
 /en/reflections/* /en/album/:splat 301
+/proyectos/instagram-notes/ /articulos/instagram-notes/ 301
+/proyectos/instagram-notes /articulos/instagram-notes/ 301
+/en/projects/instagram-notes/ /en/articles/instagram-notes/ 301
+/en/projects/instagram-notes /en/articles/instagram-notes/ 301
+/proyectos/instagram-password-bypass/ /articulos/instagram-password-bypass/ 301
+/proyectos/instagram-password-bypass /articulos/instagram-password-bypass/ 301
+/en/projects/instagram-password-bypass/ /en/articles/instagram-password-bypass/ 301
+/en/projects/instagram-password-bypass /en/articles/instagram-password-bypass/ 301
+/proyectos/club-gym-sierra/ /articulos/club-gym-sierra/ 301
+/proyectos/club-gym-sierra /articulos/club-gym-sierra/ 301
+/en/projects/club-gym-sierra/ /en/articles/club-gym-sierra/ 301
+/en/projects/club-gym-sierra /en/articles/club-gym-sierra/ 301

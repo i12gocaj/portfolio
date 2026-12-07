@@ -29,6 +29,7 @@ export const ui = {
     "hero.lead":
       "Te doy la bienvenida a mi baúl digital. Aquí guardo una parte de lo que soy, por si algún día se me olvida.",
     "hero.cta": "Ver proyectos",
+    "hero.articles": "Leer artículos",
     "hero.cv": "Descargar CV",
     "hero.photoAlt": "Javier González Casares en un evento profesional",
     "hero.now": "Ahora",
@@ -113,6 +114,7 @@ export const ui = {
     "hero.lead":
       "Welcome to my digital trunk. I keep a part of who I am in here, in case I ever forget.",
     "hero.cta": "View projects",
+    "hero.articles": "Read articles",
     "hero.cv": "Download CV",
     "hero.photoAlt": "Javier González Casares at a professional event",
     "hero.now": "Now",

@@ -1,5 +1,15 @@
 ---
-updated: 2026-12-06
+title: "Instagram Password Bypass"
+description: "Instagram asked for your current password before changing it. Purely out of courtesy."
+cover: ../../../assets/covers/articulos/instagram-password-bypass.jpg
+coverAlt: "A padlocked door next to a hole broken through the wall"
+date: 2026-12-06
+kicker: "Vulnerability Research"
+tone: "#a8979c"
+tags: ["Vulnerability Research", "Account Takeover", "Meta Bug Bounty"]
+links:
+  - href: https://github.com/i12gocaj/instagram-password-bypass
+    label: "GitHub"
 ---
 
 This story begins in a hospital in Romania.
@@ -35,4 +45,4 @@ I suppose admitting I was right cost them more than fixing it quietly. Or that i
 
 The video above is the proof I sent them, and the report with their replies is in my repository. I'm leaving it all out in the open so you can see this really happened even if it's hard to believe. I found it hard to believe too, and I had it right in front of me.
 
-A month later, another bored afternoon led me to [Instagram Notes](/en/projects/instagram-notes/). But that's another story.
+A month later, another bored afternoon led me to [Instagram Notes](/en/articles/instagram-notes/). But that's another story.

@@ -1,5 +1,15 @@
 ---
-updated: 2026-12-06
+title: "Instagram Notes audio leak"
+description: "The video was silent. The audio wasn't."
+cover: ../../../assets/covers/articulos/instagram-notes.jpg
+coverAlt: "A megaphone wrapped in cloth with copper sound waves escaping from it"
+date: 2026-12-06
+kicker: "Vulnerability disclosure"
+tone: "#c98568"
+tags: ["Vulnerability Research", "Web Security", "Meta Bug Bounty", "$1,000"]
+links:
+  - href: https://github.com/i12gocaj/Instagram-Notes-Audio-Leakage-via-URL-Extraction-Fixed
+    label: "View report"
 ---
 
 It all started out of boredom. So much for people saying it's bad to get bored now and then.
