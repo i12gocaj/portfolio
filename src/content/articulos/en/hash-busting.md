@@ -1,6 +1,6 @@
 ---
-title: "Hash busting: the email that didn't want to look like anyone"
-description: An empty email slipped into my inbox from a day-old domain. Behind it was an old spam trick and, most likely, someone warming up that domain for something worse.
+title: They used me to warm up a domain
+description: An empty email, a hash busting trick and a phishing attack that hasn't arrived yet.
 cover: ../../../assets/covers/articulos/hash-busting.jpg
 coverAlt: A column of identical envelopes, each with a different stamp, casting a single shadow
 date: 2026-12-07

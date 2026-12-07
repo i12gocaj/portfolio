@@ -1,6 +1,6 @@
 ---
-title: "Hash busting: el correo que no quería parecerse a nadie"
-description: Un correo vacío se coló en mi bandeja de entrada desde un dominio de un día. Detrás había un truco viejo del spam y, probablemente, alguien calentando ese dominio para algo peor.
+title: Me usaron para calentar un dominio
+description: Un correo vacío, un truco de hash busting y un phishing que todavía no ha llegado.
 cover: ../../../assets/covers/articulos/hash-busting.jpg
 coverAlt: Una columna de sobres idénticos, cada uno con un sello distinto, que proyectan una sola sombra
 date: 2026-12-07
