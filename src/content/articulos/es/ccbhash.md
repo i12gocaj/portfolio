@@ -34,4 +34,4 @@ Lo que salió cabe en una frase: firma igual no implica comportamiento igual. El
 
 Llegué a clase y se lo enseñé. Lo primero fue la sorpresa de que alguien hubiera tomado cartas en el asunto a raíz de un comentario hecho de pasada. Lo segundo, después de revisarlo por encima, que tenía muy buena pinta.
 
-Y ahí sigo a día de hoy, esperando a que terminen de revisarlo para poder publicarlo como aportación a la investigación. Mientras tanto, el estudio completo y la forma de reproducirlo están en [el repositorio](https://github.com/i12gocaj/ccbhash-collision-study).
+Y ahí sigo a día de hoy, esperando a que terminen de revisarlo para poder publicarlo como aportación a la investigación. Mientras tanto, el estudio completo y la forma de reproducirlo están en el repositorio.

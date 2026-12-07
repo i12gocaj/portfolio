@@ -43,6 +43,6 @@ Semanas después, el truco dejó de funcionar. Lo habían corregido sin decir un
 
 Supongo que les salía más caro darme la razón que arreglarlo en silencio. O que daba cierta vergüenza reconocer que se les había colado algo así. No lo sé, porque nunca me lo dijeron.
 
-El vídeo de arriba es la prueba que les mandé, y el informe con sus respuestas está en [mi repositorio](https://github.com/i12gocaj/instagram-password-bypass). Lo dejo todo a la vista para que podáis ver que esto pasó de verdad aunque cueste creerlo. A mí también me costó, y eso que lo tenía delante.
+El vídeo de arriba es la prueba que les mandé, y el informe con sus respuestas está en mi repositorio. Lo dejo todo a la vista para que podáis ver que esto pasó de verdad aunque cueste creerlo. A mí también me costó, y eso que lo tenía delante.
 
 Un mes más tarde, otra tarde de aburrimiento me llevó a las [Notas de Instagram](/articulos/instagram-notes/). Pero esa es otra historia.

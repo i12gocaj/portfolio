@@ -42,4 +42,4 @@ Con eso corregido llegué a la conclusión de verdad. No, no somos mejores que e
 
 Fue un estudio interesantísimo y me motivó muchísimo, porque me ayudó a entender qué ocurre con mi dinero cuando invierto. Y a entender de verdad la teoría del mercado eficiente, que viene a decir que el precio ya incluye la información que tú acabas de leer. Si crees que una empresa va a presentar buenos resultados porque lo has visto en las noticias, el mercado ya está valorando esa probabilidad. No eres un privilegiado por saberlo.
 
-Me pusieron un 10 por lo robusto del estudio. La [memoria completa](https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros/blob/main/memoria/__memoria.pdf) está en mi repositorio. Aunque noté la desilusión del tribunal al ver que no se iban a hacer ricos conmigo.
+Me pusieron un 10 por lo robusto del estudio. Aunque noté la desilusión del tribunal al ver que no se iban a hacer ricos conmigo.

@@ -42,4 +42,4 @@ With that fixed I reached the real conclusion. No, we are not better than the wo
 
 It was a fascinating study and it motivated me enormously, because it helped me understand what happens to my money when I invest. And to truly understand the efficient market hypothesis, which basically says the price already includes the information you have just read. If you think a company is going to post good results because you saw it in the news, the market is already pricing in that probability. Knowing it doesn't make you privileged.
 
-I got a 10 for how robust the study was. The [full thesis](https://github.com/i12gocaj/tfg-prediccion-direccional-activos-financieros/blob/main/memoria/__memoria.pdf) (in Spanish) is in my repository. Although I noticed the committee's disappointment on realising they weren't going to get rich with me.
+I got a 10 for how robust the study was. Although I noticed the committee's disappointment on realising they weren't going to get rich with me.

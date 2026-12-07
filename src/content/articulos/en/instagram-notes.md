@@ -51,4 +51,4 @@ I gave them the hint: maybe it was a matter of geography. I assume they tried fr
 
 If I learned anything, it's that "we can't reproduce it" doesn't always mean the problem isn't there. Sometimes it just means they're looking from somewhere else.
 
-The full report is in [my repository](https://github.com/i12gocaj/Instagram-Notes-Audio-Leakage-via-URL-Extraction-Fixed), in case you want to take a look. And no, I still don't understand Instagram Notes.
+The full report is in my repository, in case you want to take a look. And no, I still don't understand Instagram Notes.

@@ -34,4 +34,4 @@ What came out fits in one sentence: an equal signature does not imply equal beha
 
 I came to class and showed him. First came the surprise that someone had actually taken it on because of a passing remark. Then, after skimming it, that it looked very good.
 
-And that is where I still am today, waiting for the review to finish so it can be published as a contribution to the research. In the meantime, the full study and the way to reproduce it are in [the repository](https://github.com/i12gocaj/ccbhash-collision-study).
+And that is where I still am today, waiting for the review to finish so it can be published as a contribution to the research. In the meantime, the full study and the way to reproduce it are in the repository.
