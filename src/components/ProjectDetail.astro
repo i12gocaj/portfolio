@@ -1,10 +1,11 @@
 ---
+import { newTab } from "@/lib/links";
 import { render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Cover from "@/components/Cover.astro";
 import Toc from "@/components/Toc.astro";
 import { type Lang, route, useTranslations } from "@/i18n/ui";
-import { coverOf, isExternal, projectUrl, type Project } from "@/data/content";
+import { coverOf, projectUrl, type Project } from "@/data/content";
 import { projectNote } from "@/lib/content";
 
 interface Props {
@@ -51,7 +52,7 @@ const alternates = { es: projectUrl(p, "es")!, en: projectUrl(p, "en")! };
                 <li>
                   <a
                     href={l.href}
-                    rel={isExternal(l.href) ? "noopener" : undefined}
+                    {...newTab(l.href)}
                     class="underline decoration-frame underline-offset-4 transition-colors duration-150 hover:text-accent"
                   >
                     {l.label[lang]} <span aria-hidden="true">→</span>

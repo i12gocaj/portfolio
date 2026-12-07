@@ -1,6 +1,7 @@
 ---
+import { newTab } from "@/lib/links";
 import type { Lang } from "@/i18n/ui";
-import { isExternal, type Project } from "@/data/content";
+import { type Project } from "@/data/content";
 
 interface Props {
   project: Project;
@@ -26,7 +27,7 @@ const kind = filler.has(p.kind.en) ? undefined : p.kind[lang];
             <li>
               <a
                 href={l.href}
-                rel={isExternal(l.href) ? "noopener" : undefined}
+                {...newTab(l.href)}
                 class="text-slate underline decoration-frame underline-offset-4 transition-colors duration-150 hover:text-accent"
               >
                 {l.label[lang]} <span aria-hidden="true">→</span>

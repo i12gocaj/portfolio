@@ -1,4 +1,5 @@
 ---
+import { newTab } from "@/lib/links";
 import { Image } from "astro:assets";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import SectionTabs from "@/components/SectionTabs.astro";
@@ -111,9 +112,9 @@ const poems = (await reflectionListing(lang)).filter((r) => r.data.kind === "poe
 
     <p class="mt-20 border-t border-line pt-6 font-mono text-sm text-slate">
       {t("album.more")}{" "}
-      <a href={accounts.instagram} rel="noopener" class="text-ink underline decoration-frame underline-offset-4 hover:text-accent">Instagram</a>
+      <a href={accounts.instagram} {...newTab(accounts.instagram)} class="text-ink underline decoration-frame underline-offset-4 hover:text-accent">Instagram</a>
       {" · "}
-      <a href={accounts.youtube} rel="noopener" class="text-ink underline decoration-frame underline-offset-4 hover:text-accent">YouTube</a>
+      <a href={accounts.youtube} {...newTab(accounts.youtube)} class="text-ink underline decoration-frame underline-offset-4 hover:text-accent">YouTube</a>
     </p>
   </div>
 

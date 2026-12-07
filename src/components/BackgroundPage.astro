@@ -1,4 +1,5 @@
 ---
+import { newTab } from "@/lib/links";
 import { Image } from "astro:assets";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Timeline from "@/components/Timeline.astro";
@@ -36,7 +37,7 @@ const sections = [
             const preview = previewOf(d);
             return (
               <li>
-                <a href={d.href} class="group block">
+                <a href={d.href} {...newTab(d.href)} class="group block">
                   <div class="relative overflow-hidden border border-line bg-white transition-colors duration-300 group-hover:border-accent">
                     {preview && (
                       <Image

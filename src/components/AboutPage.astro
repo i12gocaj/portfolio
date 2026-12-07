@@ -1,4 +1,5 @@
 ---
+import { newTab } from "@/lib/links";
 import { Image } from "astro:assets";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import profile from "@/assets/profile.jpg";
@@ -24,8 +25,8 @@ const t = useTranslations(lang);
         </div>
         <ul class="mt-7 flex flex-wrap gap-x-6 gap-y-2 font-mono text-sm">
           <li><a href={route(lang, "background")} class="text-ink underline decoration-frame underline-offset-4 hover:text-accent">{t("about.toBackground")} →</a></li>
-          <li><a href={contact.linkedin} rel="noopener" class="text-slate hover:text-accent">LinkedIn →</a></li>
-          <li><a href={contact.github} rel="noopener" class="text-slate hover:text-accent">GitHub →</a></li>
+          <li><a href={contact.linkedin} {...newTab(contact.linkedin)} class="text-slate hover:text-accent">LinkedIn →</a></li>
+          <li><a href={contact.github} {...newTab(contact.github)} class="text-slate hover:text-accent">GitHub →</a></li>
           <li><a href={`mailto:${contact.email}`} class="text-slate hover:text-accent">Email →</a></li>
         </ul>
       </div>

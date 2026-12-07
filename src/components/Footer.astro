@@ -1,4 +1,5 @@
 ---
+import { newTab } from "@/lib/links";
 import { type Lang, useTranslations } from "@/i18n/ui";
 import { contact } from "@/data/home";
 
@@ -22,7 +23,7 @@ const links = [
       {
         links.map((l) => (
           <li>
-            <a href={l.href} rel="noopener" class="hover:text-ink transition-colors duration-150">
+            <a href={l.href} {...newTab(l.href)} class="hover:text-ink transition-colors duration-150">
               {l.label}
             </a>
           </li>

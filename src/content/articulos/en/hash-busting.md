@@ -44,7 +44,11 @@ A constant bug in an attacker's code is the best thing that can happen to you. I
 
 I searched for those 15 bytes across everything Google Threat Intelligence indexes and found 31 more attachments from the same kit, uploaded between August and December 2026, with names in the same style and not a single detection. Had I searched by hash, I'd have found one: mine. Between them they carried 31 random identifiers and none repeated. The hash buster was real, and it had been circulating since at least August.
 
-Complete emails from the kit, on the other hand, turned up only once, from another campaign and sent another way. That wasn't enough to study a real campaign, so it was time for the lab.
+Complete emails from the kit, on the other hand, turned up only once. And it wasn't even from my campaign: it came from another sender and had been sent another way.
+
+That's where the investigation changed course. It was already clear that this campaign was doing hash busting. What I couldn't tell, with a single email, was whether the trick did it any good. So I stopped looking at my case and asked the underlying question: how well do ssdeep and TLSH, the very hashes we use to recognise near-copies, hold up against this trick?
+
+To answer it I no longer needed the campaign. I needed a lab.
 
 ## Breaking the hashes on purpose
 

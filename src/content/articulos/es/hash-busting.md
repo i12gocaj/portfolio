@@ -44,7 +44,11 @@ Un fallo constante en el código de un atacante es lo mejor que te puede pasar. 
 
 Busqué esos 15 bytes en todo el contenido que indexa Google Threat Intelligence y aparecieron 31 adjuntos más del mismo kit, subidos entre agosto y diciembre de 2026, con nombres del mismo estilo y ni una sola detección. Si los hubiera buscado por hash, habría encontrado uno: el mío. Entre todos llevaban 31 identificadores aleatorios y ninguno se repetía. El hash buster existía, y llevaba circulando al menos desde agosto.
 
-Correos completos del kit, en cambio, solo apareció uno, de otra campaña y enviado por otra vía. Con eso no podía estudiar una campaña real, así que tocaba laboratorio.
+Correos completos del kit, en cambio, solo apareció uno. Y ni siquiera era de mi campaña: venía de otro remitente y se había enviado por otra vía.
+
+Ahí la investigación cambió de rumbo. Que esta campaña hacía hash busting ya estaba claro. Lo que no podía saber, con un solo correo, era si el truco le servía de algo. Así que dejé de mirar mi caso y me hice la pregunta de fondo: ¿cuánto aguantan ssdeep y TLSH, los hashes que usamos precisamente para reconocer copias parecidas, frente a este truco?
+
+Para responderla ya no necesitaba la campaña. Necesitaba un laboratorio.
 
 ## Romper los hashes a propósito
 

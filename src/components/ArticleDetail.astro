@@ -1,4 +1,5 @@
 ---
+import { newTab } from "@/lib/links";
 import { render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import BookCover from "@/components/BookCover.astro";
@@ -67,7 +68,7 @@ const toc = headings.filter((h) => h.depth === 2);
                 <li>
                   <a
                     href={l.href}
-                    rel={/^https?:/.test(l.href) ? "noopener" : undefined}
+                    {...newTab(l.href)}
                     class="underline decoration-frame underline-offset-4 transition-colors duration-150 hover:text-accent"
                   >
                     {l.label} <span aria-hidden="true">→</span>
