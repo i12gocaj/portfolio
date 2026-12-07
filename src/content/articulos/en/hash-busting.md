@@ -6,6 +6,11 @@ coverAlt: A column of identical envelopes, each with a different stamp, casting 
 date: 2026-12-07
 kicker: Threat intelligence
 tone: "#f8daac"
+links:
+  - href: https://github.com/i12gocaj/hash-busting-study/blob/main/informe/informe.pdf
+    label: "Read the report (PDF, Spanish)"
+  - href: https://github.com/i12gocaj/hash-busting-study
+    label: "View code"
 tags: [hash busting, ssdeep, TLSH, VirusTotal, email]
 ---
 

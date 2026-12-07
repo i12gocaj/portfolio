@@ -6,6 +6,11 @@ coverAlt: Una columna de sobres idénticos, cada uno con un sello distinto, que 
 date: 2026-12-07
 kicker: Inteligencia de amenazas
 tone: "#f8daac"
+links:
+  - href: https://github.com/i12gocaj/hash-busting-study/blob/main/informe/informe.pdf
+    label: "Leer el informe (PDF)"
+  - href: https://github.com/i12gocaj/hash-busting-study
+    label: "Ver código"
 tags: [hash busting, ssdeep, TLSH, VirusTotal, correo]
 ---
 
