@@ -24,7 +24,7 @@ In every one of those cases, someone is wrong. The question is who.
 
 The idea wasn't mine. José Luis Sánchez Martínez (Joseliyo), a security engineer at VirusTotal, suggested it in a class of the [expert diploma in reverse engineering and malware intelligence](https://www.nics.uma.es/Titulo-Experto-Malware) that the University of Málaga runs together with VirusTotal.
 
-He told us VirusTotal had already studied this internally, and part of it is public. In November 2025 they [ran almost 10,000 Apple binaries through Code Insight](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html): it uncovered 30 false positives from one antivirus engine and nearly a hundred malicious files no engine detected. That measures what Code Insight finds. I wanted to measure the other side: how often it's wrong when nobody agrees with it.
+He told us VirusTotal had already studied this internally, and part of it is public. In November 2025 they [ran almost 10,000 Apple binaries through Code Insight](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html): it uncovered 30 false positives from one antivirus engine and nearly a hundred malicious files no engine detected. That measures what Code Insight finds. I wanted to measure the other side: how often it's wrong when nobody agrees with it, which patterns make it fail, and how to fix them, with rules or fine-tuning, without breaking what it already gets right.
 
 ## How to decide who's right
 

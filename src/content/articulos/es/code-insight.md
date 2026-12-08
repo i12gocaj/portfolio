@@ -24,7 +24,7 @@ Alguien se equivoca en cada uno de esos casos. La pregunta es quién.
 
 La idea no fue mía. Me la propuso José Luis Sánchez Martínez (Joseliyo), ingeniero de seguridad en VirusTotal, en una clase del [Diploma de Experto en Ingeniería Inversa e Inteligencia Malware](https://www.nics.uma.es/Titulo-Experto-Malware), que la Universidad de Málaga imparte junto a VirusTotal.
 
-Nos contó que en VirusTotal ya lo habían estudiado por dentro, y una parte está publicada. En noviembre de 2025 [pasaron casi 10.000 binarios de Apple por Code Insight](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html): destapó 30 falsos positivos de un antivirus y casi un centenar de ficheros maliciosos que ningún motor detectaba. Eso mide lo que Code Insight encuentra. Yo quería medir el otro lado: cuánto se equivoca cuando nadie le da la razón.
+Nos contó que en VirusTotal ya lo habían estudiado por dentro, y una parte está publicada. En noviembre de 2025 [pasaron casi 10.000 binarios de Apple por Code Insight](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html): destapó 30 falsos positivos de un antivirus y casi un centenar de ficheros maliciosos que ningún motor detectaba. Eso mide lo que Code Insight encuentra. Yo quería medir el otro lado: cuánto se equivoca cuando nadie le da la razón, qué patrones le hacen fallar y cómo corregirlos, con reglas o reentrenándolo, sin estropear lo que ya acierta.
 
 ## Cómo se decide quién tiene razón
 
