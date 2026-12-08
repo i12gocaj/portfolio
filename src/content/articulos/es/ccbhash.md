@@ -10,7 +10,7 @@ tags: ["Malware Analysis", "Fuzzy Hashing", "Reverse Engineering", "radare2"]
 links:
   - href: https://github.com/i12gocaj/ccbhash-collision-study
     label: "Ver código"
-  - href: https://github.com/i12gocaj/ccbhash-collision-study/blob/main/output/pdf/ESTUDIO_CCBHASH.pdf
+  - href: /docs/ccbhash-estudio.pdf
     label: "Leer el manuscrito (PDF)"
   - href: https://doi.org/10.5281/zenodo.24406637
     label: "DOI"

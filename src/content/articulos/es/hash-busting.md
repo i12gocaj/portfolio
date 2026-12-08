@@ -7,7 +7,7 @@ date: 2026-12-07
 kicker: Inteligencia de amenazas
 tone: "#f8daac"
 links:
-  - href: https://github.com/i12gocaj/hash-busting-study/blob/main/informe/informe.pdf
+  - href: /docs/hash-busting-informe.pdf
     label: "Leer el informe (PDF)"
   - href: https://github.com/i12gocaj/hash-busting-study
     label: "Ver código"
