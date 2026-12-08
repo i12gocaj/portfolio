@@ -11,6 +11,8 @@ links:
     label: "Read the report (PDF, Spanish)"
   - href: /docs/code-insight-informe-tecnico.pdf
     label: "Read the technical report (PDF, Spanish)"
+  - href: https://github.com/i12gocaj/code-insight-study
+    label: "View code"
 tags: [Code Insight, VirusTotal, AI, malware, LLM]
 ---
 
@@ -20,7 +22,7 @@ Between December 2025 and October 2026, Code Insight called 1.37 million files m
 
 In every one of those cases, someone is wrong. The question is who.
 
-The idea wasn't mine. Joseliyo suggested it in class, and it struck me as one of those questions everyone asks and nobody sits down to measure. So I did.
+The idea wasn't mine. José Luis Sánchez Martínez (Joseliyo), a security engineer at VirusTotal, suggested it in class, and it struck me as one of those questions everyone asks and nobody sits down to measure. So I did.
 
 ## How to decide who's right
 
@@ -70,6 +72,6 @@ That's why, for the other direction, I don't give a single figure but a range: t
 
 The conclusion isn't that VirusTotal's AI is bad. It's that its disagreement with the antivirus engines doesn't mean the same thing in both directions. When it sees something nobody else sees, more than half the time there's nothing there. When it misses what many see, it's usually because it never looked where it was.
 
-I wrote two reports. A short visual one, for anyone. And a technical one, with the exact queries, the sampling, how the judge was measured and the list of failures, meant for the VirusTotal team to review the method rather than just take the result on trust. Both are linked above.
+I wrote two reports. A short visual one, for anyone. And a technical one, with the exact queries, the sampling, how the judge was measured and the list of failures, meant for the VirusTotal team to review the method rather than just take the result on trust. Both are linked above, along with the code and the per-sample data.
 
-Thanks to Joseliyo for the idea, and to VirusTotal for the data access that made it possible.
+Thanks to José Luis for the idea, and to VirusTotal for the data access that made it possible.

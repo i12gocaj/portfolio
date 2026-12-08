@@ -11,6 +11,8 @@ links:
     label: "Leer el informe (PDF)"
   - href: /docs/code-insight-informe-tecnico.pdf
     label: "Leer el informe técnico (PDF)"
+  - href: https://github.com/i12gocaj/code-insight-study
+    label: "Ver código"
 tags: [Code Insight, VirusTotal, IA, malware, LLM]
 ---
 
@@ -20,7 +22,7 @@ Entre diciembre de 2025 y octubre de 2026, Code Insight llamó maliciosos a 1,37
 
 Alguien se equivoca en cada uno de esos casos. La pregunta es quién.
 
-La idea no fue mía. Me la propuso Joseliyo en clase, y me pareció de esas preguntas que todo el mundo se hace y nadie se pone a medir. Así que me puse.
+La idea no fue mía. Me la propuso en clase José Luis Sánchez Martínez (Joseliyo), ingeniero de seguridad en VirusTotal, y me pareció de esas preguntas que todo el mundo se hace y nadie se pone a medir. Así que me puse.
 
 ## Cómo se decide quién tiene razón
 
@@ -70,6 +72,6 @@ Por eso, en el sentido contrario no doy una cifra cerrada sino un rango: los ant
 
 La conclusión no es que la IA de VirusTotal sea mala. Es que su desacuerdo con los antivirus no significa lo mismo en los dos sentidos. Cuando ve algo que nadie más ve, más de la mitad de las veces no hay nada. Cuando no ve lo que ven muchos, suele ser porque no llegó a mirar donde estaba.
 
-He escrito dos informes. Uno corto y visual, para cualquiera. Y otro técnico, con las consultas exactas, el muestreo, cómo se midió al juez y la lista de los fallos, pensado para que el equipo de VirusTotal pueda revisar el método y no solo creerse el resultado. Los dos están enlazados arriba.
+He escrito dos informes. Uno corto y visual, para cualquiera. Y otro técnico, con las consultas exactas, el muestreo, cómo se midió al juez y la lista de los fallos, pensado para que el equipo de VirusTotal pueda revisar el método y no solo creerse el resultado. Los dos están enlazados arriba, junto con el código y los datos de cada muestra.
 
-Gracias a Joseliyo por la propuesta, y a VirusTotal por el acceso a los datos que lo han hecho posible.
+Gracias a José Luis por la propuesta, y a VirusTotal por el acceso a los datos que lo han hecho posible.
