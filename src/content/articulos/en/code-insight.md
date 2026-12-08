@@ -22,7 +22,9 @@ Between December 2025 and October 2026, Code Insight called 1.37 million files m
 
 In every one of those cases, someone is wrong. The question is who.
 
-The idea wasn't mine. José Luis Sánchez Martínez (Joseliyo), a security engineer at VirusTotal, suggested it in class, and it struck me as one of those questions everyone asks and nobody sits down to measure. So I did.
+The idea wasn't mine. José Luis Sánchez Martínez (Joseliyo), a security engineer at VirusTotal, suggested it in a class of the [expert diploma in reverse engineering and malware intelligence](https://www.nics.uma.es/Titulo-Experto-Malware) that the University of Málaga runs together with VirusTotal.
+
+He told us VirusTotal had already studied this internally, and part of it is public. In November 2025 they [ran almost 10,000 Apple binaries through Code Insight](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html): it uncovered 30 false positives from one antivirus engine and nearly a hundred malicious files no engine detected. That measures what Code Insight finds. I wanted to measure the other side: how often it's wrong when nobody agrees with it.
 
 ## How to decide who's right
 
@@ -40,7 +42,7 @@ When Code Insight says malicious and no antivirus confirms it, the file is harml
 
 72% of those false alarms are Linux and Android binaries. And almost all of them share a name: `libaot`. They're compiled .NET libraries bundled inside a huge number of Android apps. They're legitimate, they show up by the hundreds of thousands, and Code Insight takes them for malware. A single family of files explains 60% of all its mistakes in this zone.
 
-The other mistakes are more curious. In 14% of cases, Code Insight's own explanation describes a harmless file and the verdict still says malicious. In 12%, the explanation talks about things that aren't in the file.
+The other mistakes are more curious. In 14% of cases, Code Insight's own explanation describes a harmless file and the verdict still says malicious. VirusTotal had already mentioned one such case in its Apple binaries study, an accurate technical description with the wrong verdict. It isn't a one-off. In 12%, the explanation talks about things that aren't in the file.
 
 ## The other side
 

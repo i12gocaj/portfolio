@@ -22,7 +22,9 @@ Entre diciembre de 2025 y octubre de 2026, Code Insight llamó maliciosos a 1,37
 
 Alguien se equivoca en cada uno de esos casos. La pregunta es quién.
 
-La idea no fue mía. Me la propuso en clase José Luis Sánchez Martínez (Joseliyo), ingeniero de seguridad en VirusTotal, y me pareció de esas preguntas que todo el mundo se hace y nadie se pone a medir. Así que me puse.
+La idea no fue mía. Me la propuso José Luis Sánchez Martínez (Joseliyo), ingeniero de seguridad en VirusTotal, en una clase del [Diploma de Experto en Ingeniería Inversa e Inteligencia Malware](https://www.nics.uma.es/Titulo-Experto-Malware), que la Universidad de Málaga imparte junto a VirusTotal.
+
+Nos contó que en VirusTotal ya lo habían estudiado por dentro, y una parte está publicada. En noviembre de 2025 [pasaron casi 10.000 binarios de Apple por Code Insight](https://blog.virustotal.com/2025/11/reversing-at-scale-ai-powered-malware.html): destapó 30 falsos positivos de un antivirus y casi un centenar de ficheros maliciosos que ningún motor detectaba. Eso mide lo que Code Insight encuentra. Yo quería medir el otro lado: cuánto se equivoca cuando nadie le da la razón.
 
 ## Cómo se decide quién tiene razón
 
@@ -40,7 +42,7 @@ Cuando Code Insight dice malicioso y ningún antivirus lo confirma, el fichero e
 
 El 72 % de esas falsas alarmas son binarios de Linux y Android. Y casi todas tienen el mismo nombre: `libaot`. Son librerías de .NET compiladas que llevan dentro muchísimas apps de Android. Son legítimas, aparecen por cientos de miles y Code Insight las toma por malware. Una sola familia de ficheros explica el 60 % de todos sus errores en esta zona.
 
-Los otros fallos son más curiosos. En el 14 % de los casos, la propia explicación de Code Insight describe un fichero inofensivo y aun así el veredicto dice malicioso. En un 12 %, la explicación habla de cosas que no están en el fichero.
+Los otros fallos son más curiosos. En el 14 % de los casos, la propia explicación de Code Insight describe un fichero inofensivo y aun así el veredicto dice malicioso. VirusTotal ya citaba un caso así en su estudio de binarios de Apple, una descripción técnica correcta con un veredicto equivocado. No es un caso suelto. En un 12 %, la explicación habla de cosas que no están en el fichero.
 
 ## El otro lado
 
