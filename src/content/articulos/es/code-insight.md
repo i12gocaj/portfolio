@@ -1,0 +1,75 @@
+---
+title: La IA de VirusTotal contra los antivirus
+description: Cuando Code Insight da una alarma que ningún antivirus confirma, se equivoca 57 de cada 100 veces.
+cover: ../../../assets/covers/articulos/code-insight.jpg
+coverAlt: Una cuadrícula de cien cuadrados, 57 rojos, 4 grises y 39 negros
+date: 2026-12-08
+kicker: Inteligencia de amenazas
+tone: "#e7e4df"
+links:
+  - href: /docs/code-insight-informe.pdf
+    label: "Leer el informe (PDF)"
+  - href: /docs/code-insight-informe-tecnico.pdf
+    label: "Leer el informe técnico (PDF)"
+tags: [Code Insight, VirusTotal, IA, malware, LLM]
+---
+
+Cuando subes un fichero a VirusTotal, unos setenta antivirus lo analizan y te dicen si es malicioso. Desde hace un tiempo hay una opinión más: Code Insight, una IA que lee el código y explica con palabras qué hace el fichero. Y a veces no está de acuerdo con nadie.
+
+Entre diciembre de 2025 y octubre de 2026, Code Insight llamó maliciosos a 1,37 millones de ficheros que ningún antivirus detectaba. Y al revés, llamó inofensivos a 185.502 que detectaban diez antivirus o más.
+
+Alguien se equivoca en cada uno de esos casos. La pregunta es quién.
+
+La idea no fue mía. Me la propuso Joseliyo en clase, y me pareció de esas preguntas que todo el mundo se hace y nadie se pone a medir. Así que me puse.
+
+## Cómo se decide quién tiene razón
+
+No puedes revisar 1,5 millones de ficheros a mano, así que cogí una muestra: 1.500 del primer grupo y 1.280 del segundo, al azar y repartidos por tipo de fichero, para que los ejecutables de Windows no se comieran a los PDF ni a los scripts de Python. Todo con análisis estático. Ningún fichero se ejecutó.
+
+Quedaba lo difícil: alguien tenía que decidir, fichero a fichero, si era malicioso. Lo hizo otro modelo de IA, que leía el contenido sin saber qué habían dicho Code Insight ni los antivirus.
+
+Poner una IA a juzgar a otra IA suena a trampa, y lo es si no mides al juez. Así que antes lo puse a prueba con 1.094 ficheros cuyo veredicto ya se conocía. De los 575 legítimos no llamó malicioso a ninguno. Del malware clasificado reconoció el 74 %. Es decir, el juez no se inventa malware, pero a veces se le escapa. Con esos números corregí todos los resultados.
+
+## Las falsas alarmas
+
+Cuando Code Insight dice malicioso y ningún antivirus lo confirma, el fichero es inofensivo en el 57 % de los casos. Malware de verdad, en el 38 %. El resto queda en zona gris: adware, herramientas, cosas que depende de a quién preguntes.
+
+![Falsas alarmas por tipo de fichero](../../../assets/articulos/code-insight/tipos.png)
+
+El 72 % de esas falsas alarmas son binarios de Linux y Android. Y casi todas tienen el mismo nombre: `libaot`. Son librerías de .NET compiladas que llevan dentro muchísimas apps de Android. Son legítimas, aparecen por cientos de miles y Code Insight las toma por malware. Una sola familia de ficheros explica el 60 % de todos sus errores en esta zona.
+
+Los otros fallos son más curiosos. En el 14 % de los casos, la propia explicación de Code Insight describe un fichero inofensivo y aun así el veredicto dice malicioso. En un 12 %, la explicación habla de cosas que no están en el fichero.
+
+## El otro lado
+
+En el sentido contrario, cuando Code Insight dice inofensivo y diez antivirus o más dicen malicioso, todo depende de cuántos sean. Con 10 a 19 motores, los antivirus aciertan solo en el 15 % de los casos. Con 40 o más, en el 68 %.
+
+![Quién acierta, según cuántos antivirus lo detectan](../../../assets/articulos/code-insight/motores.png)
+
+Y aquí el error es de otro tipo. Cuando Code Insight no ve el malware, su explicación casi nunca menciona nada sospechoso. No lo vio, sin más. La carga iba cifrada, estaba en una parte del fichero que no leyó o dentro de un binario que no llegó a entender.
+
+## Dos arreglos que no cuestan nada
+
+Lo que más me gustó del estudio es que los errores más gordos tienen arreglos baratos.
+
+El primero es reconocer las librerías `libaot`. Con eso desaparece el 60 % de las falsas alarmas, sin perder ni un acierto. El segundo es aún más simple: si la propia explicación de Code Insight dice que el fichero es inofensivo, no marcarlo como malicioso. Juntos, su acierto en las alarmas que ningún antivirus confirma pasa del 38 % al 66 %.
+
+![Acierto de Code Insight con los dos arreglos](../../../assets/articulos/code-insight/arreglos.png)
+
+Como las reglas las saqué de las mismas muestras con las que luego las medí, las probé otra vez con ficheros nuevos que no había visto. Aguantaron: la de `libaot` acertó 30 de 30 y la de la explicación, 62 de 64. Hay otras dos más pequeñas para el sentido contrario, una para PDF casi vacíos con un enlace y otra para binarios de Linux que Code Insight lee con la arquitectura equivocada. Aciertan casi siempre, pero recuperan pocos casos.
+
+## Dónde cojea el juez
+
+Hay una parte en la que no me fío del todo de mis propios números, y prefiero decirlo.
+
+Con los programas de Windows, el juez reconocía solo el 53 % del malware conocido. Le di más herramientas, un análisis de capacidades con capa y las cargas que el fichero lleva escondidas, y subió al 59 %, sin dejar de acertar con los legítimos. Pero sigue siendo poco. Revisé uno a uno los que fallaba y casi ninguno era malware evidente: eran trampas para videojuegos, envoltorios que esconden el código de verdad dentro y fragmentos rotos de otros ficheros. Cosas que, leyendo solo el código, cuesta llamar malware.
+
+Por eso, en el sentido contrario no doy una cifra cerrada sino un rango: los antivirus llevan razón entre el 39 % y el 67 % de las veces. El 71 % de esos ficheros son programas de Windows, justo donde el juez ve menos.
+
+## Lo que me llevo
+
+La conclusión no es que la IA de VirusTotal sea mala. Es que su desacuerdo con los antivirus no significa lo mismo en los dos sentidos. Cuando ve algo que nadie más ve, más de la mitad de las veces no hay nada. Cuando no ve lo que ven muchos, suele ser porque no llegó a mirar donde estaba.
+
+He escrito dos informes. Uno corto y visual, para cualquiera. Y otro técnico, con las consultas exactas, el muestreo, cómo se midió al juez y la lista de los fallos, pensado para que el equipo de VirusTotal pueda revisar el método y no solo creerse el resultado. Los dos están enlazados arriba.
+
+Gracias a Joseliyo por la propuesta, y a VirusTotal por el acceso a los datos que lo han hecho posible.
