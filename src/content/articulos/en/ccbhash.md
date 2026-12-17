@@ -3,7 +3,7 @@ title: "CCBHash collision study"
 description: "\"Anyone who wants to can have a go,\" the professor said. I had a go."
 cover: ../../../assets/covers/articulos/ccbhash.jpg
 coverAlt: "Two different keys casting the same shadow"
-date: 2026-11-21
+date: 2026-12-16
 kicker: "Malware research"
 tone: "#d9b48f"
 tags: ["Malware Analysis", "Fuzzy Hashing", "Reverse Engineering", "radare2"]
@@ -11,8 +11,10 @@ links:
   - href: https://github.com/i12gocaj/ccbhash-collision-study
     label: "View code"
   - href: /docs/ccbhash-estudio.pdf
-    label: "Read the paper (PDF, Spanish)"
-  - href: https://doi.org/10.5281/zenodo.24406637
+    label: "Read the study (PDF, Spanish)"
+  - href: /docs/ccbhash-sintesis.pdf
+    label: "Read the 2-page summary (PDF, Spanish)"
+  - href: https://doi.org/10.5281/zenodo.24406636
     label: "DOI"
 ---
 
@@ -30,8 +32,18 @@ Since I'm convinced that with AI we can do almost anything, I couldn't turn down
 
 I put the best models to work, but on one condition: a very strict methodology, both statistical and mathematical, so that the results wouldn't depend on what the AI believed but on what the mathematics proved. Every claim had to be checkable. That left no room for us to get it wrong.
 
-What came out fits in one sentence: an equal signature does not imply equal behaviour. The study separates the three reasons why CCBHash gives the same signature to different functions, and backs each with examples anyone can verify. The most striking is a set of 256 functions that share a signature and return provably different results. And over a public corpus of 7.2 million functions it counts, one by one, every pair that matches.
+What came out fits in one sentence: an equal signature does not imply equal behaviour. The study separates the three reasons why CCBHash gives the same signature to different functions, and backs each with examples anyone can verify. The most striking is a set of 256 functions that share a signature and return provably different results. And over a public dataset of 7.2 million functions I counted, one by one, every pair that matches.
 
 I came to class and showed him. First came the surprise that someone had actually taken it on because of a passing remark. Then, after skimming it, that it looked very good.
 
-And that is where I still am today, waiting for the review to finish so it can be published as a contribution to the research. In the meantime, the full study and the way to reproduce it are in the repository.
+A few days later, having reviewed it, he raised an objection. Some of the conclusions about collisions were debatable: different functions sharing a signature is, to some extent, normal. The question that matters is whether it causes false alarms when the tool is used on real malware. So it had to be tested on real malware.
+
+First, I made sure the foundations held. I extracted 19.42 million functions again, directly from the binaries of public Linux programs, and reproduced the 7.2 million original records bit for bit on Windows Server 2025 x64 and on Windows 11 ARM64.
+
+Then, what he asked for: 3,106 complete Windows executables, 1,683 malware samples from 50 families and 1,423 clean programs, analysed without running them and compared with `compare_files`, CCBHash's file comparator, at its 0.58 cutoff. For what it is meant to do, it works: if you already know something is malware, it gets the family right around 89% of the time. But as a detector it fails. It flags 70% of the clean programs as similar to malware, and 92% when compared in the opposite direction.
+
+Some of those matches have an explanation. Of the 210,245 function pairs with an identical signature, 94,342 come from Microsoft libraries, installers, the UPX packer and C++ code that almost every program shares. But not all of them are harmless: in 8,895 an actual assembly instruction or constant changes, and CCBHash does not see it.
+
+And the most useful part: a tested improvement. Comparing in both directions and keeping the lower of the two scores cuts false alarms in half, to 38%. Raising the cutoff to 0.90 as well brings them down to 6.85% while still getting the family right in 74.6% of cases.
+
+The study is published and open: report, summary, code and data. Anyone can check every number on their own computer, offline, with a single command: `python3 -I -B comprobar.py`.

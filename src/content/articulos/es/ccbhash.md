@@ -3,7 +3,7 @@ title: "Estudio de colisiones de CCBHash"
 description: "«Quien quiera, que se anime», dijo el profesor. Me animé."
 cover: ../../../assets/covers/articulos/ccbhash.jpg
 coverAlt: "Dos llaves distintas que proyectan la misma sombra"
-date: 2026-11-21
+date: 2026-12-16
 kicker: "Investigación de malware"
 tone: "#d9b48f"
 tags: ["Malware Analysis", "Fuzzy Hashing", "Reverse Engineering", "radare2"]
@@ -11,8 +11,10 @@ links:
   - href: https://github.com/i12gocaj/ccbhash-collision-study
     label: "Ver código"
   - href: /docs/ccbhash-estudio.pdf
-    label: "Leer el manuscrito (PDF)"
-  - href: https://doi.org/10.5281/zenodo.24406637
+    label: "Leer el estudio (PDF)"
+  - href: /docs/ccbhash-sintesis.pdf
+    label: "Leer la síntesis en 2 páginas (PDF)"
+  - href: https://doi.org/10.5281/zenodo.24406636
     label: "DOI"
 ---
 
@@ -30,8 +32,18 @@ Como estoy convencido de que con la IA somos capaces de casi cualquier cosa, no 
 
 Puse a trabajar a los mejores modelos, pero con una condición: una metodología muy estricta, tanto estadística como matemática, para que los resultados no dependieran de lo que la IA creyera, sino de lo que las matemáticas demostraran. Cada afirmación tenía que poder comprobarse. Así no había lugar a que nos equivocásemos.
 
-Lo que salió cabe en una frase: firma igual no implica comportamiento igual. El estudio separa los tres motivos por los que CCBHash da la misma firma a funciones distintas, y acompaña cada uno de ejemplos que cualquiera puede verificar. El más llamativo son 256 funciones que comparten firma y devuelven resultados demostrablemente distintos. Y sobre un corpus público de 7,2 millones de funciones cuenta, una por una, todas las parejas que coinciden.
+Lo que salió cabe en una frase: firma igual no implica comportamiento igual. El estudio separa los tres motivos por los que CCBHash da la misma firma a funciones distintas, y acompaña cada uno de ejemplos que cualquiera puede verificar. El más llamativo son 256 funciones que comparten firma y devuelven resultados demostrablemente distintos. Y sobre un depósito público de 7,2 millones de funciones conté, una por una, todas las parejas que coinciden.
 
 Llegué a clase y se lo enseñé. Lo primero fue la sorpresa de que alguien hubiera tomado cartas en el asunto a raíz de un comentario hecho de pasada. Lo segundo, después de revisarlo por encima, que tenía muy buena pinta.
 
-Y ahí sigo a día de hoy, esperando a que terminen de revisarlo para poder publicarlo como aportación a la investigación. Mientras tanto, el estudio completo y la forma de reproducirlo están en el repositorio.
+Días después, ya revisado, me puso una pega. Algunas conclusiones sobre las colisiones eran discutibles: que funciones distintas compartan firma es, hasta cierto punto, normal. La pregunta que importa es si eso provoca falsas alarmas cuando se usa con malware de verdad. Así que tocaba probarlo con malware real.
+
+Antes de nada, asegurar la base. Extraje de nuevo, directamente de los binarios, 19,42 millones de funciones de programas públicos de Linux, y reproduje bit a bit los 7,2 millones de registros originales en Windows Server 2025 x64 y en Windows 11 ARM64.
+
+Después, lo que me pidió: 3.106 ejecutables completos de Windows, 1.683 de malware de 50 familias y 1.423 programas sanos, analizados sin ejecutarlos y comparados con `compare_files`, el comparador de archivos de CCBHash, con su corte de 0,58. Para lo que sirve, sirve: si ya sabes que algo es malware, acierta su familia en torno al 89 % de las veces. Pero como detector falla. Marca como parecidos a malware el 70 % de los programas sanos, y el 92 % si se compara en el sentido contrario.
+
+Parte de esas coincidencias tienen explicación. De las 210.245 parejas de funciones con la firma idéntica, 94.342 vienen de librerías de Microsoft, instaladores, el compresor UPX y código de C++ que comparte casi cualquier programa. Pero no todas son inocentes: hay 8.895 en las que cambia de verdad una instrucción o una constante del ensamblador, y CCBHash no lo ve.
+
+Y lo más útil: una mejora comprobada. Comparar en los dos sentidos y quedarse con el menor de los dos resultados reduce las falsas alarmas a la mitad, al 38 %. Si además se sube el corte a 0,90, caen al 6,85 % y se sigue acertando la familia en el 74,6 % de los casos.
+
+El estudio está publicado y es abierto: informe, síntesis, código y datos. Cualquiera puede comprobar todos los números en su ordenador, sin conexión, con un solo comando: `python3 -I -B comprobar.py`.
