@@ -40,12 +40,12 @@ Días después, ya revisado, me puso una pega. Algunas conclusiones sobre las co
 
 Tenía razón, y me llevé una lección. Los cálculos no tenían ningún error; el enfoque, sí. Puedes usar métodos que no dejan nada a la opinión y aplicarlos a una pregunta que sí la deja. Las matemáticas demostraban lo que había medido, no que fuera lo que había que medir. Así que tocaba probarlo con malware real.
 
-Antes de nada, asegurar la base. Extraje de nuevo, directamente de los binarios, 19,42 millones de funciones de programas públicos de Linux, y reproduje bit a bit los 7,2 millones de registros originales en Windows Server 2025 x64 y en Windows 11 ARM64.
+Antes de nada, asegurar la base. Extraje de nuevo, directamente de los binarios, 19,42 millones de funciones de programas públicos de Linux, y reproduje bit a bit el cálculo de los 7,2 millones de registros desde los metadatos originales en Windows Server 2025 x64 y en Windows 11 ARM64.
 
 Después, lo que me pidió: 3.106 ejecutables completos de Windows, 1.683 de malware de 50 familias y 1.423 programas sanos, analizados sin ejecutarlos y comparados con `compare_files`, el comparador de archivos de CCBHash, con su corte de 0,58. Para lo que sirve, sirve: si ya sabes que algo es malware, acierta su familia en torno al 89 % de las veces. Pero como detector falla. Marca como parecidos a malware el 70 % de los programas sanos, y el 92 % si se compara en el sentido contrario.
 
-Parte de esas coincidencias tienen explicación. De las 210.245 parejas de funciones con la firma idéntica, 94.342 vienen de librerías de Microsoft, instaladores, el compresor UPX y código de C++ que comparte casi cualquier programa. Pero no todas son inocentes: hay 8.895 en las que cambia de verdad una instrucción o una constante del ensamblador, y CCBHash no lo ve.
+Parte de esas coincidencias tienen explicación. De las 210.245 parejas de funciones con la firma idéntica, 94.342 vienen de librerías de Microsoft, instaladores, el compresor UPX y código de C++ que comparte casi cualquier programa. Pero no todas son iguales: en 8.895 cambia una instrucción o una constante del ensamblador (y en 2.136 cambia la cantidad de instrucciones), sin que CCBHash lo refleje.
 
-Y lo más útil: una mejora comprobada. Comparar en los dos sentidos y quedarse con el menor de los dos resultados reduce las falsas alarmas a la mitad, al 38 %. Si además se sube el corte a 0,90, caen al 6,85 % y se sigue acertando la familia en el 74,6 % de los casos.
+Y lo más útil: una mejora comprobada. Comparar en los dos sentidos y quedarse con el menor de los dos resultados reduce las falsas alarmas a la mitad, al 38 % (54 % con la media). Si además se sube el corte a 0,90, caen al 6,85 % sobre los 964 programas con lectura completa, mientras el 74,6 % del malware sigue encontrando al menos una referencia de su misma familia por encima de ese corte.
 
 El estudio está publicado y es abierto: informe, síntesis, código y datos. Cualquiera puede comprobar todos los números en su ordenador, sin conexión, con un solo comando: `python3 -I -B comprobar.py`.

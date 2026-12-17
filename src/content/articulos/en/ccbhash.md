@@ -40,12 +40,12 @@ A few days later, having reviewed it, he raised an objection. Some of the conclu
 
 He was right, and I took a lesson from it. The calculations had no errors; the approach did. You can use methods that leave nothing to opinion and still apply them to a question that does. The mathematics proved what I had measured, not that it was the right thing to measure. So it had to be tested on real malware.
 
-First, I made sure the foundations held. I extracted 19.42 million functions again, directly from the binaries of public Linux programs, and reproduced the 7.2 million original records bit for bit on Windows Server 2025 x64 and on Windows 11 ARM64.
+First, I made sure the foundations held. I extracted 19.42 million functions again, directly from the binaries of public Linux programs, and reproduced the signature calculation for the 7.2 million original records bit for bit from the published metadata on Windows Server 2025 x64 and on Windows 11 ARM64.
 
 Then, what he asked for: 3,106 complete Windows executables, 1,683 malware samples from 50 families and 1,423 clean programs, analysed without running them and compared with `compare_files`, CCBHash's file comparator, at its 0.58 cutoff. For what it is meant to do, it works: if you already know something is malware, it gets the family right around 89% of the time. But as a detector it fails. It flags 70% of the clean programs as similar to malware, and 92% when compared in the opposite direction.
 
-Some of those matches have an explanation. Of the 210,245 function pairs with an identical signature, 94,342 come from Microsoft libraries, installers, the UPX packer and C++ code that almost every program shares. But not all of them are harmless: in 8,895 an actual assembly instruction or constant changes, and CCBHash does not see it.
+Some of those matches have an explanation. Of the 210,245 function pairs with an identical signature, 94,342 come from Microsoft libraries, installers, the UPX packer and C++ code that almost every program shares. But not all of them are identical: in 8,895 an assembly instruction or constant changes (and 2,136 more differ in instruction count), without CCBHash reflecting it.
 
-And the most useful part: a tested improvement. Comparing in both directions and keeping the lower of the two scores cuts false alarms in half, to 38%. Raising the cutoff to 0.90 as well brings them down to 6.85% while still getting the family right in 74.6% of cases.
+And the most useful part: a tested improvement. Comparing in both directions and keeping the lower of the two scores cuts false alarms in half, to 38% (54% with the mean). Raising the cutoff to 0.90 as well brings them down to 6.85% across the 964 fully read programs, while 74.6% of malware samples still find at least one reference from their own family above that cutoff.
 
 The study is published and open: report, summary, code and data. Anyone can check every number on their own computer, offline, with a single command: `python3 -I -B comprobar.py`.
