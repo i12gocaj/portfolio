@@ -2,10 +2,10 @@
 title: VirusTotal's AI against the antivirus engines
 description: When Code Insight raises an alarm that no antivirus confirms, it's wrong 57 times out of 100.
 cover: ../../../assets/covers/articulos/code-insight.jpg
-coverAlt: A grid of a hundred squares, 57 red, 4 grey and 39 black
+coverAlt: "A magnifying glass inspecting a small butterfly that looks like a copper-orange scorpion inside the lens"
 date: 2026-12-08
 kicker: Threat intelligence
-tone: "#e7e4df"
+tone: "#e6e0d4"
 links:
   - href: /docs/code-insight-informe.pdf
     label: "Read the report (PDF, Spanish)"

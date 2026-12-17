@@ -2,10 +2,10 @@
 title: La IA de VirusTotal contra los antivirus
 description: Cuando Code Insight da una alarma que ningún antivirus confirma, se equivoca 57 de cada 100 veces.
 cover: ../../../assets/covers/articulos/code-insight.jpg
-coverAlt: Una cuadrícula de cien cuadrados, 57 rojos, 4 grises y 39 negros
+coverAlt: "Una lupa mirando una pequeña mariposa que dentro del cristal se ve como un escorpión en cobre anaranjado"
 date: 2026-12-08
 kicker: Inteligencia de amenazas
-tone: "#e7e4df"
+tone: "#e6e0d4"
 links:
   - href: /docs/code-insight-informe.pdf
     label: "Leer el informe (PDF)"
