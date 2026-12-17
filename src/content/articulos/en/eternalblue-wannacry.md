@@ -1,6 +1,6 @@
 ---
-title: "I opened WannaCry to see how it got in"
-description: "Nobody had to click a thing. Windows held the door open on its own."
+title: "Before WannaCry came EternalBlue"
+description: "It knocked twice. If Windows was behind on updates, it made room all on its own."
 cover: ../../../assets/covers/articulos/eternalblue-wannacry.jpg
 coverAlt: "A row of standing matchsticks falling in a chain reaction as a copper-orange flame jumps from one to the next"
 date: 2026-12-17

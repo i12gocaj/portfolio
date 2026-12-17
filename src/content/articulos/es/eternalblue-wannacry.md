@@ -1,6 +1,6 @@
 ---
-title: "Abrí WannaCry para ver cómo entraba"
-description: "No hacía falta hacer clic en nada. Windows le abría la puerta solo."
+title: "Antes de WannaCry iba EternalBlue"
+description: "Llamaba dos veces a la puerta. Si Windows no estaba al día, le hacía hueco él solo."
 cover: ../../../assets/covers/articulos/eternalblue-wannacry.jpg
 coverAlt: "Una hilera de cerillas de pie cayendo en cadena mientras una llama cobre anaranjada salta de una a otra"
 date: 2026-12-17
