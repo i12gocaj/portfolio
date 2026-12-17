@@ -1,11 +1,11 @@
 ---
-title: "EternalBlue por dentro"
-description: "WannaCry no improvisaba nada: llevaba el robo grabado en 189 pasos y un cronómetro."
+title: "Abrí WannaCry para ver cómo entraba"
+description: "No hacía falta hacer clic en nada. Windows le abría la puerta solo."
 cover: ../../../assets/covers/articulos/eternalblue-wannacry.jpg
-coverAlt: "Dos cajones de archivador juntos: las fichas del primero se desbordan sobre el segundo, cerrado con candado"
+coverAlt: "Una hilera de cerillas de pie cayendo en cadena mientras una llama cobre anaranjada salta de una a otra"
 date: 2026-12-17
 kicker: "Ingeniería inversa"
-tone: "#95a8b4"
+tone: "#8da0af"
 tags: ["Malware Analysis", "Reverse Engineering", "EternalBlue", "WannaCry", "IDA Pro"]
 links:
   - href: /docs/eternalblue-wannacry-informe.pdf

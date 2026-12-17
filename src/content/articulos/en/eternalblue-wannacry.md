@@ -1,11 +1,11 @@
 ---
-title: "Inside EternalBlue"
-description: "WannaCry did not improvise a thing: it carried the heist recorded in 189 steps and a stopwatch."
+title: "I opened WannaCry to see how it got in"
+description: "Nobody had to click a thing. Windows held the door open on its own."
 cover: ../../../assets/covers/articulos/eternalblue-wannacry.jpg
-coverAlt: "Two wooden card-catalog drawers side by side: paper slips from the first overflow into the padlocked second drawer"
+coverAlt: "A row of standing matchsticks falling in a chain reaction as a copper-orange flame jumps from one to the next"
 date: 2026-12-17
 kicker: "Reverse engineering"
-tone: "#95a8b4"
+tone: "#8da0af"
 tags: ["Malware Analysis", "Reverse Engineering", "EternalBlue", "WannaCry", "IDA Pro"]
 links:
   - href: /docs/eternalblue-wannacry-informe.pdf
