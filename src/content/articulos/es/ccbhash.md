@@ -30,13 +30,15 @@ Pero lo que de verdad me dio que pensar fue lo del tiempo. No creo que en ningú
 
 Como estoy convencido de que con la IA somos capaces de casi cualquier cosa, no pude rechazar la invitación. Le dediqué unas cuantas tardes, como reto, y porque me atraía la idea de hacer algo de investigación.
 
-Puse a trabajar a los mejores modelos, pero con una condición: una metodología muy estricta, tanto estadística como matemática, para que los resultados no dependieran de lo que la IA creyera, sino de lo que las matemáticas demostraran. Cada afirmación tenía que poder comprobarse. Así no había lugar a que nos equivocásemos.
+Puse a trabajar a los mejores modelos, pero con una condición: una metodología muy estricta, tanto estadística como matemática, para que los resultados no dependieran de lo que la IA creyera, sino de lo que las matemáticas demostraran. Cada afirmación tenía que poder comprobarse. Así, pensaba, no había lugar a que nos equivocásemos.
 
 Lo que salió cabe en una frase: firma igual no implica comportamiento igual. El estudio separa los tres motivos por los que CCBHash da la misma firma a funciones distintas, y acompaña cada uno de ejemplos que cualquiera puede verificar. El más llamativo son 256 funciones que comparten firma y devuelven resultados demostrablemente distintos. Y sobre un depósito público de 7,2 millones de funciones conté, una por una, todas las parejas que coinciden.
 
 Llegué a clase y se lo enseñé. Lo primero fue la sorpresa de que alguien hubiera tomado cartas en el asunto a raíz de un comentario hecho de pasada. Lo segundo, después de revisarlo por encima, que tenía muy buena pinta.
 
-Días después, ya revisado, me puso una pega. Algunas conclusiones sobre las colisiones eran discutibles: que funciones distintas compartan firma es, hasta cierto punto, normal. La pregunta que importa es si eso provoca falsas alarmas cuando se usa con malware de verdad. Así que tocaba probarlo con malware real.
+Días después, ya revisado, me puso una pega. Algunas conclusiones sobre las colisiones eran discutibles: que funciones distintas compartan firma es, hasta cierto punto, normal. La pregunta que importa es si eso provoca falsas alarmas cuando se usa con malware de verdad.
+
+Tenía razón, y me llevé una lección. Los cálculos no tenían ningún error; el enfoque, sí. Puedes usar métodos que no dejan nada a la opinión y aplicarlos a una pregunta que sí la deja. Las matemáticas demostraban lo que había medido, no que fuera lo que había que medir. Así que tocaba probarlo con malware real.
 
 Antes de nada, asegurar la base. Extraje de nuevo, directamente de los binarios, 19,42 millones de funciones de programas públicos de Linux, y reproduje bit a bit los 7,2 millones de registros originales en Windows Server 2025 x64 y en Windows 11 ARM64.
 
